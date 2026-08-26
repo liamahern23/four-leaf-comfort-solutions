@@ -2,13 +2,12 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { UserRound } from "lucide-react";
+import Image from "next/image";
 
 const owners = [
   {
     name: "Liam Ahern",
     title: "Co-Owner",
-    photoAlt: "Headshot of Liam Ahern, Co-Owner of Four Leaf Comfort Solutions",
     bio: [
       "Liam believes every homeowner deserves honest advice, clear communication, and an experience that feels straightforward from the first conversation to the final walkthrough. As a co-owner of Four Leaf Comfort Solutions, he's committed to helping homeowners make informed decisions while ensuring every project reflects the quality, professionalism, and care the company is known for.",
       "His focus is building lasting relationships through transparency, reliability, and treating every home with the same level of respect he would expect in his own.",
@@ -17,7 +16,6 @@ const owners = [
   {
     name: "Aidan Ahern",
     title: "Co-Owner",
-    photoAlt: "Headshot of Aidan Ahern, Co-Owner of Four Leaf Comfort Solutions",
     bio: [
       "Aidan is dedicated to providing homeowners with dependable service, thoughtful recommendations, and a commitment to quality workmanship on every project. As a co-owner of Four Leaf Comfort Solutions, he believes every customer deserves honest communication, attention to detail, and confidence that the job will be completed the right way.",
       "He takes pride in building trust through consistency, professionalism, and making sure every homeowner has a positive experience from beginning to end.",
@@ -51,42 +49,52 @@ export default function Owners() {
           </motion.h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          {owners.map((o, i) => (
-            <motion.div
-              key={o.name}
-              initial={{ opacity: 0, y: 32 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{
-                duration: 0.6,
-                delay: 0.15 + i * 0.12,
-                ease: [0.22, 1, 0.36, 1],
-              }}
-              className="bg-cream rounded-2xl border border-cream-warm p-8 lg:p-10 hover:border-green/20 hover:shadow-xl hover:shadow-green/5 transition-all duration-300"
-            >
-              {/* Headshot placeholder — swap the div below for a next/image once photos are available */}
-              <div
-                role="img"
-                aria-label={o.photoAlt}
-                className="w-28 h-28 rounded-full bg-green-dark/8 border border-green/15 flex items-center justify-center mb-6"
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          {/* Left: owner bios */}
+          <div className="flex flex-col gap-8 lg:gap-10 order-2 lg:order-1">
+            {owners.map((o, i) => (
+              <motion.div
+                key={o.name}
+                initial={{ opacity: 0, y: 32 }}
+                animate={inView ? { opacity: 1, y: 0 } : {}}
+                transition={{
+                  duration: 0.6,
+                  delay: 0.15 + i * 0.12,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+                className="bg-cream rounded-2xl border border-cream-warm p-8 lg:p-10 hover:border-green/20 hover:shadow-xl hover:shadow-green/5 transition-all duration-300"
               >
-                <UserRound size={40} className="text-green/40" strokeWidth={1.5} />
-              </div>
+                <h3 className="font-serif text-2xl text-charcoal mb-1">{o.name}</h3>
+                <p className="text-green-mid text-xs font-semibold tracking-widest uppercase mb-5">
+                  {o.title}
+                </p>
 
-              <h3 className="font-serif text-2xl text-charcoal mb-1">{o.name}</h3>
-              <p className="text-green-mid text-xs font-semibold tracking-widest uppercase mb-5">
-                {o.title}
-              </p>
+                <div className="flex flex-col gap-4">
+                  {o.bio.map((paragraph, idx) => (
+                    <p key={idx} className="text-charcoal-light text-sm leading-relaxed">
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              </motion.div>
+            ))}
+          </div>
 
-              <div className="flex flex-col gap-4">
-                {o.bio.map((paragraph, idx) => (
-                  <p key={idx} className="text-charcoal-light text-sm leading-relaxed">
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
-            </motion.div>
-          ))}
+          {/* Right: photo of Aidan and Liam */}
+          <motion.div
+            initial={{ opacity: 0, y: 32 }}
+            animate={inView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="order-1 lg:order-2 relative w-full max-w-md mx-auto lg:max-w-none aspect-[573/950] rounded-2xl overflow-hidden border border-cream-warm shadow-xl shadow-green/10"
+          >
+            <Image
+              src="/images/team/aidan-liam-owners.jpg"
+              alt="Aidan and Liam of Four Leaf Comfort Solutions"
+              fill
+              sizes="(max-width: 1024px) 90vw, 480px"
+              className="object-cover"
+            />
+          </motion.div>
         </div>
       </div>
     </section>

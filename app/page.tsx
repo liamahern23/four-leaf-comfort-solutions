@@ -10,6 +10,7 @@ import FourLeaves from "@/components/FourLeaves";
 import TrustStats from "@/components/TrustStats";
 import AboutCTA from "@/components/AboutCTA";
 import BeforeAfter from "@/components/BeforeAfter";
+import Gallery from "@/components/Gallery";
 import FAQ from "@/components/FAQ";
 import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
@@ -30,6 +31,7 @@ export default function Home() {
         <TrustStats />
         <AboutCTA />
         <BeforeAfter />
+        <Gallery />
         <FAQ />
         <ContactCTA />
       </main>
