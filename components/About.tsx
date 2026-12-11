@@ -35,8 +35,8 @@ export default function About() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-green-dark text-lg font-medium leading-relaxed"
             >
-              Family owned. Second generation. Built on over 25 years of
-              family experience in the insulation industry.
+              Family owned. Second generation. Backed by our father&apos;s 25+
+              years in the insulation industry.
             </motion.p>
           </div>
 
@@ -49,7 +49,7 @@ export default function About() {
           >
             <p>
               Four Leaf Comfort Solutions is a second-generation family
-              business, built on more than 25 years of family experience in
+              business. Our father has more than 25 years of experience in
               the insulation industry. We grew up around this trade, and we
               started Four Leaf to bring that hands-on knowledge to
               homeowners across Northeast Ohio in a way that feels personal

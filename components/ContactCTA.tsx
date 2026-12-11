@@ -2,7 +2,7 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Phone, Mail, MapPin, ArrowRight, CheckCircle } from "lucide-react";
+import { Phone, Mail, MapPin, ArrowRight, CheckCircle, ShieldCheck } from "lucide-react";
 import { attributionFields, newEventId, pushEvent } from "@/lib/tracking";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xzdlqzdq";
@@ -125,6 +125,18 @@ export default function ContactCTA() {
               ))}
             </motion.div>
 
+            {/* Trust badge: general liability certificate on file (policy 8/20/2026 to 8/20/2027) */}
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={inView ? { opacity: 1 } : {}}
+              transition={{ duration: 0.6, delay: 0.45 }}
+              className="flex flex-wrap gap-3 mt-8"
+            >
+              <div className="flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-3.5 py-2">
+                <ShieldCheck size={13} className="text-gold/70" />
+                <span className="text-white/50 text-xs font-medium tracking-wide">Insured</span>
+              </div>
+            </motion.div>
           </div>
 
           {/* Right: form */}

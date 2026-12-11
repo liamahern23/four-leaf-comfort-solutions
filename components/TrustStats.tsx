@@ -8,7 +8,7 @@ const stats = [
   {
     icon: CalendarClock,
     value: "25+",
-    label: "Years of Family Experience",
+    label: "Years of Our Father's Industry Experience",
   },
   {
     icon: Users,
