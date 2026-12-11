@@ -8,7 +8,8 @@ const links = [
   { label: "Schedule Inspection", href: "#contact" },
 ];
 
-export default function Footer() {
+// Pages other than the home page pass home="/" so section links lead back to it.
+export default function Footer({ home = "" }: { home?: string }) {
   return (
     <footer className="bg-charcoal text-white py-16">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -52,7 +53,7 @@ export default function Footer() {
               <ul className="flex flex-col gap-3">
                 {links.map((l) => (
                   <li key={l.href}>
-                    <a href={l.href} className="text-white/40 hover:text-white text-sm transition-colors">
+                    <a href={home + l.href} className="text-white/40 hover:text-white text-sm transition-colors">
                       {l.label}
                     </a>
                   </li>
@@ -85,6 +86,9 @@ export default function Footer() {
           <p className="text-white/20 text-xs">
             © {new Date().getFullYear()} Four Leaf Comfort Solutions. All rights reserved.
           </p>
+          <a href="/privacy-policy" className="text-white/40 hover:text-white text-xs transition-colors">
+            Privacy Policy
+          </a>
           <p className="text-white/15 text-xs">
             Family owned & operated · Northeast Ohio
           </p>

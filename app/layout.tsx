@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Tracking from "@/components/Tracking";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -7,6 +8,13 @@ export const metadata: Metadata = {
     "Family-owned residential insulation company serving Northeast Ohio. Attic insulation, wall insulation, air sealing, and more. Schedule your free home inspection today.",
   keywords:
     "insulation company northeast ohio, attic insulation, wall insulation, air sealing, residential insulation, home comfort",
+  // Ownership checks for Search Console and Meta. Each tag appears only once its value is set.
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+    other: process.env.META_DOMAIN_VERIFICATION
+      ? { "facebook-domain-verification": process.env.META_DOMAIN_VERIFICATION }
+      : undefined,
+  },
 };
 
 export default function RootLayout({
@@ -24,7 +32,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Tracking />
+      </body>
     </html>
   );
 }

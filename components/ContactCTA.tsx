@@ -3,6 +3,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { Phone, Mail, MapPin, ArrowRight, CheckCircle, ShieldCheck, Award } from "lucide-react";
+import { attributionFields, newEventId, pushEvent } from "@/lib/tracking";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xzdlqzdq";
 
@@ -12,11 +13,15 @@ export default function ContactCTA() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
   const [status, setStatus] = useState<Status>("idle");
+  const inFlight = useRef(false);
   const [form, setForm] = useState({ name: "", phone: "", email: "", message: "" });
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (inFlight.current) return;
+    inFlight.current = true;
     setStatus("submitting");
+    const eventId = newEventId();
 
     try {
       const res = await fetch(FORMSPREE_ENDPOINT, {
@@ -27,6 +32,8 @@ export default function ContactCTA() {
           phone: form.phone,
           email: form.email,
           message: form.message,
+          ...attributionFields(),
+          event_id: eventId,
         }),
       });
 
@@ -34,13 +41,26 @@ export default function ContactCTA() {
 
       if (res.ok) {
         setStatus("success");
+        // Counts as a lead only when Formspree confirms it accepted the submission.
+        if (data?.ok === true) {
+          pushEvent("quote_form_success", {
+            event_id: eventId,
+            form_id: "quote_form",
+            form_location: "contact_section",
+            service_needed: "not_asked",
+          });
+        }
       } else {
         console.error("[Formspree] Submission rejected:", data);
+        pushEvent("quote_form_error", { event_id: eventId, error_type: String(res.status) });
         setStatus("error");
       }
     } catch (err) {
       console.error("[Formspree] Network error:", err);
+      pushEvent("quote_form_error", { event_id: eventId, error_type: "network" });
       setStatus("error");
+    } finally {
+      inFlight.current = false;
     }
   };
 
@@ -225,6 +245,14 @@ export default function ContactCTA() {
 
                 <p className="text-white/20 text-xs text-center">
                   No spam. No sales calls. Just a confirmation and a time that works.
+                </p>
+                <p className="text-white/40 text-xs text-center">
+                  By submitting this form you agree that Four Leaf Comfort Solutions may contact you
+                  about your request. See our{" "}
+                  <a href="/privacy-policy" className="underline underline-offset-2 hover:text-white">
+                    Privacy Policy
+                  </a>
+                  .
                 </p>
               </form>
             )}

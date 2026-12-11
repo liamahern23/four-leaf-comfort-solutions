@@ -119,6 +119,7 @@ export default function Nav() {
               </a>
               <a
                 href="tel:3307528971"
+                data-loc="mobile_menu"
                 className="text-gold/70 text-center text-base"
               >
                 (330) 752-8971
