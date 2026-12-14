@@ -4,6 +4,11 @@ import JsonLd from "@/components/JsonLd";
 import MobileCallBar from "@/components/MobileCallBar";
 import { SITE, home, businessSchema } from "@/lib/site";
 import "./globals.css";
+import { Inter, Playfair_Display } from "next/font/google";
+
+// Self-hosted at build time: no render-blocking request to Google Fonts.
+const inter = Inter({ subsets: ["latin"], weight: ["300", "400", "500", "600"], variable: "--font-inter", display: "swap" });
+const playfair = Playfair_Display({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-playfair", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -34,15 +39,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
       <body>
         <JsonLd data={businessSchema()} />
         {children}

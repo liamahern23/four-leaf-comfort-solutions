@@ -38,8 +38,8 @@ export default function Hero() {
           </motion.h1>
 
           {/* Headline */}
-          <motion.p
-            {...fadeUp(0.2)}
+          {/* No fade-in on the headline: it is the page's largest element, so it should paint immediately. */}
+          <p
             className="font-serif text-5xl md:text-6xl lg:text-7xl xl:text-[82px] text-white leading-[1.08] tracking-tight mb-8"
           >
             Your Home Should
@@ -47,7 +47,7 @@ export default function Hero() {
             <span className="text-gold">Feel Right</span>
             {" "}<br />
             in Every Room.
-          </motion.p>
+          </p>
 
           {/* Subheadline */}
           <motion.p
