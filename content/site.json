@@ -13,7 +13,12 @@
   "hours": "Monday to Friday, 8 AM to 6 PM",
   "facebook": "https://www.facebook.com/profile.php?id=61591346887483",
   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Four+Leaf+Comfort+Solutions+3490+Ridgewood+Rd+Fairlawn+OH+44333",
-  "site": "https://fourleafcomfortsolution.com"
+  "site": "https://fourleafcomfortsolution.com",
+  "alternateNames": [
+   "Four Leaf",
+   "Fourleaf",
+   "Four Leaf Comfort"
+  ]
  },
  "services": [
   {
@@ -47,13 +52,31 @@
       "We check the depth and type of the insulation that's there now in several spots.",
       "We look for air leaks at top plates, wiring and plumbing penetrations, recessed lights and the attic hatch.",
       "We check the soffit vents and whether baffles are in place.",
-      "You get a written scope and price. If air sealing, baffles or removal are needed, they're listed as their own line items."
+      "You get a written scope and price. If [air sealing](/air-sealing), [baffles](/attic-baffles-ventilation) or [removal](/insulation-removal) are needed, they're listed as their own line items."
      ]
     },
     {
      "h": "Fiberglass or cellulose?",
      "p": [
-      "Both are blown in as loose fill, and both are rated by R-value per inch on the bag. Which one fits depends on the attic, what's already up there and your preference. We'll explain the options on your quote."
+      "Both are blown in as loose fill, and both are rated by R-value per inch on the bag. Which one fits depends on the attic, what's already up there and your preference. We'll explain the options on your quote. More on the materials and how loose fill goes in: [blown-in insulation](/blown-in-insulation)."
+     ]
+    },
+    {
+     "h": "What affects the price of attic insulation",
+     "list": [
+      "The attic's square footage and how easy it is to reach",
+      "How much insulation is there now, and whether it can stay",
+      "The target R-value and the material",
+      "Whether air sealing, baffles or removal are needed first"
+     ],
+     "p": [
+      "We measure before we price, and every part of the job is its own line on the written quote. The inspection and quote are free."
+     ]
+    },
+    {
+     "h": "Attic insulation in Akron, Fairlawn and nearby",
+     "p": [
+      "We insulate attics in [Akron](/service-areas/akron-oh), [Fairlawn](/service-areas/fairlawn-oh) and communities across Summit, Medina, Portage and Stark counties. See [all the areas we serve](/service-areas)."
      ]
     },
     {
@@ -78,9 +101,101 @@
     }
    ],
    "related": [
+    "blown-in-insulation",
     "air-sealing",
-    "attic-baffles-ventilation",
     "insulation-removal"
+   ]
+  },
+  {
+   "slug": "blown-in-insulation",
+   "name": "Blown-In Insulation",
+   "short": "Blown-In Insulation",
+   "title": "Blown-In Insulation in Akron, OH | Four Leaf",
+   "meta": "Blown-in fiberglass and cellulose insulation for attics and existing walls in Akron, Fairlawn and Summit County. Free inspection, written quote.",
+   "h1": "Blown-In Insulation in Akron & Summit County",
+   "lede": "Blown-in insulation is loose fill that a machine blows through a hose into an attic or into closed wall cavities. We install it in existing homes in Akron, Fairlawn and across Summit County, after a free inspection and a written scope and price.",
+   "gbp": "Blown-in fiberglass or cellulose insulation for attic floors, and blown insulation for existing exterior walls through small drilled holes. We measure first and size the job from the product's coverage chart. Akron, Fairlawn and Summit County. Free inspection and written quote.",
+   "image": {
+    "src": "/images/site/insulation-blowing-machine.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Four Leaf insulation blowing machine used for blown-in insulation",
+    "caption": "One of our insulation blowing machines."
+   },
+   "image2": {
+    "src": "/images/site/attic-inspection-existing-insulation.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Flashlight on thin, uneven existing insulation in an attic during an inspection",
+    "caption": "Existing attic insulation found on an inspection, before anything new was blown in. Not our installation."
+   },
+   "sections": [
+    {
+     "h": "Where blown-in insulation goes",
+     "list": [
+      "Attic floors. Loose fill is blown over and between the ceiling joists, on top of the old insulation when it's dry and clean. See [blown-in attic insulation](/attic-insulation).",
+      "Existing exterior walls. Insulation is blown into each stud bay through a small drilled hole, and the hole is patched. See [wall insulation for existing homes](/wall-insulation).",
+      "Attic sections that are hard to reach with rolls, such as the small side attics of Cape Cods and the separate attics of split-levels."
+     ]
+    },
+    {
+     "h": "Fiberglass or cellulose?",
+     "p": [
+      "Both are common loose-fill materials, and both are labeled with an R-value per inch. Which one fits depends on the space, what's already there and your preference. The product is named on your written quote."
+     ]
+    },
+    {
+     "h": "How a blown-in job is sized",
+     "p": [
+      "Summit County is in climate zone 5. For an uninsulated attic here, the U.S. Department of Energy recommends R-49 to R-60, or adding R-38 to R-49 where 3 to 4 inches already exist.",
+      "How deep that is depends on the product. Every bag of loose-fill insulation carries a coverage chart, required by the Federal Trade Commission, that lists the minimum thickness and the number of bags needed for each R-value. We size the job from the chart for the material and R-value on your quote."
+     ]
+    },
+    {
+     "h": "What we check before anything is blown in",
+     "list": [
+      "Air leaks in the attic floor. When [air sealing](/air-sealing) is on your quote, it's done first, because gaps are hard to reach once they're buried.",
+      "Soffit vents. Where a vented eave needs them, [baffles](/attic-baffles-ventilation) go in before the insulation.",
+      "Old insulation that is wet, matted or contaminated by animals, which usually has to be [removed](/insulation-removal) first.",
+      "Knob-and-tube wiring and vermiculite, which have to be evaluated or tested before anyone insulates around them."
+     ]
+    },
+    {
+     "h": "What affects the cost of blown-in insulation",
+     "list": [
+      "The size of the attic, or the number and height of the walls",
+      "How much insulation is there now",
+      "The target R-value and the material",
+      "Any removal, air sealing or baffles needed first",
+      "For walls, the siding or interior finish we drill through"
+     ],
+     "p": [
+      "We measure first and put the price in writing, with each part of the job on its own line. The inspection and written quote are free. We serve [Akron](/service-areas/akron-oh), [Fairlawn](/service-areas/fairlawn-oh) and [communities across four counties](/service-areas)."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Is blown-in insulation the same as spray foam?",
+     "a": "No. Blown-in insulation is loose fiberglass or cellulose blown through a hose. Spray foam is sprayed as a liquid that expands. We use foam to seal gaps during air sealing; the insulation we blow in is fiberglass or cellulose."
+    },
+    {
+     "q": "Can blown-in insulation go over my old insulation?",
+     "a": "Often, yes. Dry, clean insulation can usually stay, with new material blown on top. Insulation that is wet, moldy or contaminated by animals should come out first, and vermiculite should be tested before anyone disturbs it."
+    },
+    {
+     "q": "How much does blown-in insulation cost?",
+     "a": "It depends on the size of the space, what's there now, the target R-value and any prep work. We measure before we price, and the inspection and written quote are free."
+    },
+    {
+     "q": "Do you install blown-in insulation near me?",
+     "a": "We serve Akron, Fairlawn and communities across Summit, Medina, Portage and Stark counties. Call (330) 752-8971 or request a free inspection online."
+    }
+   ],
+   "related": [
+    "attic-insulation",
+    "wall-insulation",
+    "air-sealing"
    ]
   },
   {
@@ -103,7 +218,7 @@
     {
      "h": "How existing walls are insulated",
      "p": [
-      "We drill a small hole into each stud bay, either through the siding outside or through the plaster or drywall inside, depending on the house. We blow insulation into the cavity until it's filled, then plug and patch the holes. The material is chosen for your walls and listed on your quote."
+      "We drill a small hole into each stud bay, either through the siding outside or through the plaster or drywall inside, depending on the house. We blow insulation into the cavity until it's filled, then plug and patch the holes. The material is chosen for your walls and listed on your quote. See how [blown-in insulation](/blown-in-insulation) works."
      ]
     },
     {
@@ -137,9 +252,9 @@
     }
    ],
    "related": [
+    "blown-in-insulation",
     "attic-insulation",
-    "air-sealing",
-    "insulation-removal"
+    "air-sealing"
    ]
   },
   {
@@ -179,7 +294,7 @@
     {
      "h": "Why sealing comes before insulating",
      "p": [
-      "ENERGY STAR recommends sealing air leaks before adding insulation, because once new insulation is blown in, the gaps underneath are buried and hard to reach. When air sealing is on your quote, it's the first step."
+      "ENERGY STAR recommends sealing air leaks before adding insulation, because once [new insulation is blown in](/blown-in-insulation), the gaps underneath are buried and hard to reach. When air sealing is on your quote, it's the first step."
      ]
     },
     {
@@ -225,7 +340,7 @@
     {
      "h": "What baffles do",
      "p": [
-      "Where an attic has soffit vents, the building code (IRC R806.3) requires that insulation not block the free flow of air, with at least a 1-inch space between the insulation and the roof deck at the vent. Baffles hold that space open so insulation can go all the way to the outside wall."
+      "Where an attic has soffit vents, the building code (IRC R806.3) requires that insulation not block the free flow of air, with at least a 1-inch space between the insulation and the roof deck at the vent. Baffles hold that space open so [attic insulation](/attic-insulation) can go all the way to the outside wall."
      ]
     },
     {
@@ -286,7 +401,7 @@
       "It's been wet, or it's stained or matted",
       "It has rodent droppings, nesting or tunnels",
       "There's mold on it or on the roof deck above",
-      "It needs to come out so the attic floor can be air sealed"
+      "It needs to come out so the attic floor can be [air sealed](/air-sealing)"
      ]
     },
     {
@@ -324,7 +439,7 @@
    "slug": "akron-oh",
    "city": "Akron",
    "title": "Insulation Contractor in Akron, OH | Four Leaf",
-   "meta": "Attic and wall insulation for Akron homes, from 1920s colonials to post-war Capes. Air sealing, baffles and removal. Free inspection, written quote.",
+   "meta": "Blown-in attic and wall insulation for Akron homes, from 1920s colonials to post-war Capes. Air sealing, baffles, removal. Free inspection.",
    "h1": "Insulation Contractor in Akron, OH",
    "image": {
     "src": "/images/site/four-leaf-insulation-truck.jpg",
@@ -366,12 +481,29 @@
      "p": [
       "Summit County is in climate zone 5. The U.S. Department of Energy recommends R-49 to R-60 for an uninsulated attic here, or adding R-38 to R-49 where 3 to 4 inches already exist. How deep that is depends on the product. Every bag of loose-fill insulation carries a coverage chart, required by the Federal Trade Commission, that lists the minimum thickness and the number of bags needed for each R-value. We size the job from the chart for the material and R-value on your quote."
      ]
+    },
+    {
+     "h": "Attic and blown-in insulation in Akron",
+     "p": [
+      "In most Akron houses the attic is the first place we look. We blow fiberglass or cellulose over the attic floor to the R-value on your quote: see [blown-in attic insulation](/attic-insulation). Where exterior walls are hollow, we blow insulation into each stud bay through small drilled holes: see [wall insulation for existing homes](/wall-insulation) and [how blown-in insulation works](/blown-in-insulation).",
+      "If the old attic insulation is wet, matted or shows signs of mice or other animals, it usually has to come out first: see [insulation removal](/insulation-removal). Gaps in the attic floor are sealed before new insulation goes in when [air sealing](/air-sealing) is on your quote."
+     ]
+    },
+    {
+     "h": "Near Akron",
+     "p": [
+      "We also serve [Fairlawn](/service-areas/fairlawn-oh), Copley, Bath, Cuyahoga Falls, Tallmadge, Barberton, Norton and communities across Summit, Medina, Portage and Stark counties. See [all the areas we serve](/service-areas)."
+     ]
     }
    ],
    "faqs": [
     {
      "q": "Can you insulate plaster walls?",
      "a": "Usually, yes. We drill small holes through the siding outside or the plaster inside, whichever suits the house, fill each stud bay and patch the holes. We check for knob-and-tube wiring before we quote."
+    },
+    {
+     "q": "Do you install blown-in insulation in Akron?",
+     "a": "Yes. We blow fiberglass or cellulose into Akron attics, and blown insulation into existing exterior walls through small drilled holes. Every job starts with a free inspection and a written scope and price."
     },
     {
      "q": "Which parts of Akron do you serve?",
@@ -476,7 +608,7 @@
   "Stark"
  ],
  "home": {
-  "title": "Insulation Contractor in Akron & Fairlawn, OH | Four Leaf",
+  "title": "Four Leaf Comfort Solutions | Akron & Fairlawn Insulation",
   "meta": "Family-owned insulation company in Fairlawn serving Akron and Summit County. Attic and wall insulation, air sealing, baffles, removal. Free inspection."
  },
  "areasPage": {

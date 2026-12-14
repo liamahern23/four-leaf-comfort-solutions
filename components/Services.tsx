@@ -16,6 +16,15 @@ const services = [
   },
   {
     number: "02",
+    title: "Blown-In Insulation",
+    href: "/blown-in-insulation",
+    subtitle: "Fiberglass or Cellulose",
+    body: "Loose-fill insulation blown into attic floors, and into existing exterior walls through small drilled holes. The product and R-value are named on your written quote.",
+    detail: "Attics & existing walls",
+    accent: false,
+  },
+  {
+    number: "03",
     title: "Wall Insulation",
     href: "/wall-insulation",
     subtitle: "Existing Walls",
@@ -24,7 +33,7 @@ const services = [
     accent: false,
   },
   {
-    number: "03",
+    number: "04",
     title: "Air Sealing",
     href: "/air-sealing",
     subtitle: "Top Plates & Penetrations",
@@ -33,7 +42,7 @@ const services = [
     accent: false,
   },
   {
-    number: "04",
+    number: "05",
     title: "Baffles & Ventilation",
     href: "/attic-baffles-ventilation",
     subtitle: "At the Eaves",
@@ -42,7 +51,7 @@ const services = [
     accent: false,
   },
   {
-    number: "05",
+    number: "06",
     title: "Insulation Removal",
     href: "/insulation-removal",
     subtitle: "Old, Damaged, or Contaminated",

@@ -37,6 +37,7 @@ export function businessSchema() {
     "@type": "HomeAndConstructionBusiness",
     "@id": BIZ_ID,
     name: business.name,
+    alternateName: business.alternateNames,
     legalName: business.legalName,
     url: SITE,
     telephone: business.phoneE164,
@@ -77,6 +78,19 @@ export function businessSchema() {
         itemOffered: { "@type": "Service", name: s.name, url: `${SITE}/${s.slug}` },
       })),
     },
+  };
+}
+
+// Tells Google the site's name and the short forms people search for ("four leaf", "fourleaf").
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE}/#website`,
+    url: SITE,
+    name: business.name,
+    alternateName: business.alternateNames,
+    publisher: { "@id": BIZ_ID },
   };
 }
 

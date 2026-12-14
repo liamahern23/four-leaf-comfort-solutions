@@ -1,8 +1,31 @@
 // Building blocks shared by the service and service-area pages. Server components, same brand system as the home page.
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { Phone, ChevronRight, ArrowRight, CheckCircle2 } from "lucide-react";
 import type { Img, Section } from "@/lib/site";
 import { services, cities } from "@/lib/site";
+
+// Copy in content/site.json may carry in-text links as [label](/path). Only site-relative paths are linked.
+const LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+export function Rich({ text }: { text: string }) {
+  const out: ReactNode[] = [];
+  let last = 0;
+  for (const m of Array.from(text.matchAll(LINK))) {
+    const i = m.index ?? 0;
+    if (i > last) out.push(text.slice(last, i));
+    out.push(
+      <a key={i} href={m[2]} className="text-green-dark font-medium underline underline-offset-2 decoration-green/30 hover:decoration-green-dark">
+        {m[1]}
+      </a>
+    );
+    last = i + m[0].length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return <>{out}</>;
+}
+
+/** Plain text with link markup removed (for schema and previews). */
+export const plain = (t: string) => t.replace(LINK, "$1");
 
 export function Crumbs({ items }: { items: { name: string; path?: string }[] }) {
   return (
@@ -80,24 +103,24 @@ export function Sections({ sections }: { sections: Section[] }) {
       {sections.map((s) => (
         <section key={s.h}>
           <h2 className="font-serif text-3xl md:text-[34px] text-charcoal leading-tight mb-5">{s.h}</h2>
-          {s.p?.map((t) => (
-            <p key={t.slice(0, 40)} className="text-charcoal-light text-[17px] leading-relaxed mb-4 max-w-3xl">{t}</p>
-          ))}
           {s.list && (
             <ul className="flex flex-col gap-3 max-w-3xl">
               {s.list.map((t) => (
                 <li key={t} className="flex gap-3 text-charcoal-light text-[16px] leading-relaxed">
                   <CheckCircle2 size={18} className="text-green-mid flex-shrink-0 mt-1" />
-                  <span>{t}</span>
+                  <span><Rich text={t} /></span>
                 </li>
               ))}
             </ul>
           )}
+          {s.p?.map((t) => (
+            <p key={t.slice(0, 40)} className="text-charcoal-light text-[17px] leading-relaxed mb-4 max-w-3xl"><Rich text={t} /></p>
+          ))}
           {s.sub?.map((x) => (
             <div key={x.h} className="mt-7">
               <h3 className="text-charcoal font-semibold text-xl mb-3">{x.h}</h3>
               {x.p.map((t) => (
-                <p key={t.slice(0, 40)} className="text-charcoal-light text-[17px] leading-relaxed mb-4 max-w-3xl">{t}</p>
+                <p key={t.slice(0, 40)} className="text-charcoal-light text-[17px] leading-relaxed mb-4 max-w-3xl"><Rich text={t} /></p>
               ))}
             </div>
           ))}

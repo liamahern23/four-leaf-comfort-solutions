@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Tracking from "@/components/Tracking";
 import JsonLd from "@/components/JsonLd";
 import MobileCallBar from "@/components/MobileCallBar";
-import { SITE, home, businessSchema } from "@/lib/site";
+import { SITE, home, businessSchema, websiteSchema } from "@/lib/site";
 import "./globals.css";
 import { Inter, Playfair_Display } from "next/font/google";
 
@@ -42,6 +42,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
       <body>
         <JsonLd data={businessSchema()} />
+        <JsonLd data={websiteSchema()} />
         {children}
         <MobileCallBar />
         <Tracking />
