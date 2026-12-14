@@ -26,36 +26,36 @@ export default function Footer({ home = "" }: { home?: string }) {
               </div>
               <div>
                 <p className="text-white font-semibold text-sm">Four Leaf Comfort Solutions</p>
-                <p className="text-gold/50 text-xs">Northeast Ohio</p>
+                <p className="text-gold/80 text-xs">Northeast Ohio</p>
               </div>
             </div>
-            <p className="text-white/30 text-sm leading-relaxed mb-6">
+            <p className="text-white/65 text-sm leading-relaxed mb-6">
               Family-owned residential insulation company in Fairlawn, serving Akron
               and Summit, Medina, Portage and Stark counties.
             </p>
             <div className="flex flex-col gap-3">
-              <a href="tel:3307528971" className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-sm">
+              <a href="tel:3307528971" className="flex items-center gap-3 text-white/65 hover:text-white/70 transition-colors text-sm">
                 <Phone size={14} className="text-gold/50" />
                 (330) 752-8971
               </a>
-              <a href={business.mapsUrl} className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-sm">
+              <a href={business.mapsUrl} className="flex items-center gap-3 text-white/65 hover:text-white/70 transition-colors text-sm">
                 <MapPin size={14} className="text-gold/50" />
                 3490 Ridgewood Rd, Suite G, Fairlawn, OH 44333
               </a>
-              <span className="text-white/30 text-sm pl-[26px]">Mon–Fri, 8 AM – 6 PM</span>
+              <span className="text-white/65 text-sm pl-[26px]">Mon–Fri, 8 AM – 6 PM</span>
             </div>
           </div>
 
           {/* Navigation */}
           <div className="flex-1 flex flex-col sm:flex-row gap-12">
             <div>
-              <p className="text-white/20 text-xs font-semibold tracking-widest uppercase mb-5">
+              <p className="text-white/55 text-xs font-semibold tracking-widest uppercase mb-5">
                 Site
               </p>
               <ul className="flex flex-col gap-3">
                 {links.map((l) => (
                   <li key={l.href}>
-                    <a href={home + l.href} className="text-white/40 hover:text-white text-sm transition-colors">
+                    <a href={home + l.href} className="text-white/65 hover:text-white text-sm transition-colors">
                       {l.label}
                     </a>
                   </li>
@@ -63,13 +63,13 @@ export default function Footer({ home = "" }: { home?: string }) {
               </ul>
             </div>
             <div>
-              <p className="text-white/20 text-xs font-semibold tracking-widest uppercase mb-5">
+              <p className="text-white/55 text-xs font-semibold tracking-widest uppercase mb-5">
                 Services
               </p>
               <ul className="flex flex-col gap-3">
                 {services.map((s) => (
                   <li key={s.slug}>
-                    <a href={`/${s.slug}`} className="text-white/40 hover:text-white text-sm transition-colors">
+                    <a href={`/${s.slug}`} className="text-white/65 hover:text-white text-sm transition-colors">
                       {s.short}
                     </a>
                   </li>
@@ -77,19 +77,19 @@ export default function Footer({ home = "" }: { home?: string }) {
               </ul>
             </div>
             <div>
-              <p className="text-white/20 text-xs font-semibold tracking-widest uppercase mb-5">
+              <p className="text-white/55 text-xs font-semibold tracking-widest uppercase mb-5">
                 Service Areas
               </p>
               <ul className="flex flex-col gap-3">
                 {cities.map((c) => (
                   <li key={c.slug}>
-                    <a href={`/service-areas/${c.slug}`} className="text-white/40 hover:text-white text-sm transition-colors">
+                    <a href={`/service-areas/${c.slug}`} className="text-white/65 hover:text-white text-sm transition-colors">
                       {c.city}, OH
                     </a>
                   </li>
                 ))}
                 <li>
-                  <a href="/service-areas" className="text-white/40 hover:text-white text-sm transition-colors">
+                  <a href="/service-areas" className="text-white/65 hover:text-white text-sm transition-colors">
                     All service areas
                   </a>
                 </li>
@@ -100,13 +100,13 @@ export default function Footer({ home = "" }: { home?: string }) {
 
         {/* Bottom */}
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <p className="text-white/20 text-xs">
+          <p className="text-white/55 text-xs">
             © {new Date().getFullYear()} Four Leaf Comfort Solutions. All rights reserved.
           </p>
-          <a href="/privacy-policy" className="text-white/40 hover:text-white text-xs transition-colors">
+          <a href="/privacy-policy" className="text-white/65 hover:text-white text-xs transition-colors">
             Privacy Policy
           </a>
-          <p className="text-white/15 text-xs">
+          <p className="text-white/55 text-xs">
             Family owned & operated · Northeast Ohio
           </p>
         </div>
