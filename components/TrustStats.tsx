@@ -12,8 +12,8 @@ const stats = [
   },
   {
     icon: Users,
-    value: "Second",
-    label: "Generation Business",
+    value: "Family",
+    label: "Owned Business",
   },
   {
     icon: MapPin,

@@ -35,7 +35,7 @@ export default function PrivacyPolicy() {
       <main className="bg-cream">
         <article className="max-w-3xl mx-auto px-6 py-16 text-charcoal leading-relaxed [&_h2]:font-serif [&_h2]:text-2xl [&_h2]:mt-10 [&_h2]:mb-3 [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:mb-4 [&_li]:mb-2">
           <h1 className="font-serif text-4xl mb-2">Privacy Policy</h1>
-          <p className="text-sm text-charcoal-light">Last updated: December 11, 2026</p>
+          <p className="text-sm text-charcoal-light">Last updated: December 14, 2026</p>
           <p>
             Four Leaf Comfort Solutions (&ldquo;Four Leaf,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;) is a locally
             owned residential insulation company serving Summit, Stark, Medina and Portage counties in Ohio. This
