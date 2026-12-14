@@ -2,13 +2,13 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Users, Clipboard, Smile, Heart, MapPin } from "lucide-react";
+import { Users, Clipboard, Smile, ShieldCheck, MapPin } from "lucide-react";
 
 const pillars = [
   {
     icon: Users,
     title: "Family Owned & Operated",
-    body: "There's no franchise behind us, no national call center, and no subcontractors you've never met. You deal with us directly — from the first call to the final walkthrough.",
+    body: "There's no franchise behind us and no national call center. You deal with our family-owned company directly.",
   },
   {
     icon: Clipboard,
@@ -21,9 +21,9 @@ const pillars = [
     body: "The inspection is free, and the quote is yours to keep. If you decide to go another direction, that's fine — we're not going to follow up five times or manufacture urgency.",
   },
   {
-    icon: Heart,
-    title: "Built Around Comfort & Health",
-    body: "Properly insulated and air-sealed homes don't just feel better — they have fewer allergens, less dust infiltration, and more consistent air quality. That matters to us too.",
+    icon: ShieldCheck,
+    title: "Insured & Local",
+    body: "We carry general liability insurance, and our office is on Ridgewood Road in Fairlawn, close to the homes we work on.",
   },
   {
     icon: MapPin,
@@ -58,7 +58,7 @@ export default function WhyUs() {
               className="font-serif text-4xl md:text-5xl text-charcoal leading-tight mb-6"
             >
               We do this
-              <br />
+              {" "}<br />
               <span className="text-green">differently.</span>
             </motion.h2>
             <motion.p

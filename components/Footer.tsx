@@ -1,4 +1,5 @@
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, MapPin } from "lucide-react";
+import { business, services, cities } from "@/lib/site";
 
 const links = [
   { label: "Our Process", href: "#process" },
@@ -11,7 +12,7 @@ const links = [
 // Pages other than the home page pass home="/" so section links lead back to it.
 export default function Footer({ home = "" }: { home?: string }) {
   return (
-    <footer className="bg-charcoal text-white py-16">
+    <footer className="bg-charcoal text-white pt-16 pb-28 lg:pb-16">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-24 pb-12 border-b border-white/10">
           {/* Brand */}
@@ -29,18 +30,19 @@ export default function Footer({ home = "" }: { home?: string }) {
               </div>
             </div>
             <p className="text-white/30 text-sm leading-relaxed mb-6">
-              Family-owned residential insulation. Attic insulation, wall insulation,
-              air sealing, baffles, and insulation removal — done right, for real.
+              Family-owned residential insulation company in Fairlawn, serving Akron
+              and Summit, Medina, Portage and Stark counties.
             </p>
             <div className="flex flex-col gap-3">
               <a href="tel:3307528971" className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-sm">
                 <Phone size={14} className="text-gold/50" />
                 (330) 752-8971
               </a>
-              <span className="flex items-center gap-3 text-white/40 text-sm">
+              <a href={business.mapsUrl} className="flex items-center gap-3 text-white/40 hover:text-white/70 transition-colors text-sm">
                 <MapPin size={14} className="text-gold/50" />
-                3490 Ridgewood Rd, Fairlawn, OH 44333
-              </span>
+                3490 Ridgewood Rd, Suite G, Fairlawn, OH 44333
+              </a>
+              <span className="text-white/30 text-sm pl-[26px]">Mon–Fri, 8 AM – 6 PM</span>
             </div>
           </div>
 
@@ -65,17 +67,32 @@ export default function Footer({ home = "" }: { home?: string }) {
                 Services
               </p>
               <ul className="flex flex-col gap-3">
-                {[
-                  "Attic Insulation",
-                  "Wall Insulation",
-                  "Air Sealing",
-                  "Baffles & Ventilation",
-                  "Insulation Removal",
-                ].map((s) => (
-                  <li key={s}>
-                    <span className="text-white/40 text-sm">{s}</span>
+                {services.map((s) => (
+                  <li key={s.slug}>
+                    <a href={`/${s.slug}`} className="text-white/40 hover:text-white text-sm transition-colors">
+                      {s.short}
+                    </a>
                   </li>
                 ))}
+              </ul>
+            </div>
+            <div>
+              <p className="text-white/20 text-xs font-semibold tracking-widest uppercase mb-5">
+                Service Areas
+              </p>
+              <ul className="flex flex-col gap-3">
+                {cities.map((c) => (
+                  <li key={c.slug}>
+                    <a href={`/service-areas/${c.slug}`} className="text-white/40 hover:text-white text-sm transition-colors">
+                      {c.city}, OH
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <a href="/service-areas" className="text-white/40 hover:text-white text-sm transition-colors">
+                    All service areas
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

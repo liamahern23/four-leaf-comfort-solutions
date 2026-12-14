@@ -4,17 +4,24 @@ import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { Phone, Mail, MapPin, ArrowRight, CheckCircle, ShieldCheck } from "lucide-react";
 import { attributionFields, newEventId, pushEvent } from "@/lib/tracking";
+import { business, services } from "@/lib/site";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xzdlqzdq";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
-export default function ContactCTA() {
+export default function ContactCTA({
+  location = "contact_section",
+  defaultService = "",
+}: {
+  location?: string;
+  defaultService?: string;
+}) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
   const [status, setStatus] = useState<Status>("idle");
   const inFlight = useRef(false);
-  const [form, setForm] = useState({ name: "", phone: "", email: "", message: "" });
+  const [form, setForm] = useState({ name: "", phone: "", email: "", town: "", service: defaultService, message: "" });
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -31,6 +38,9 @@ export default function ContactCTA() {
           name: form.name,
           phone: form.phone,
           email: form.email,
+          town: form.town,
+          service: form.service,
+          page: typeof window !== "undefined" ? window.location.pathname : "",
           message: form.message,
           ...attributionFields(),
           event_id: eventId,
@@ -46,8 +56,8 @@ export default function ContactCTA() {
           pushEvent("quote_form_success", {
             event_id: eventId,
             form_id: "quote_form",
-            form_location: "contact_section",
-            service_needed: "not_asked",
+            form_location: location,
+            service_needed: form.service || "not_given",
           });
         }
       } else {
@@ -97,8 +107,8 @@ export default function ContactCTA() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-white/45 text-base leading-relaxed mb-12"
             >
-              We'll come out, take a full look at your attic and walls, and give
-              you a written scope and quote before we leave. No obligation.
+              We'll come out, take a full look at your attic and any problem walls,
+              and give you a written scope and quote. No obligation.
             </motion.p>
 
             {/* Contact details */}
@@ -110,7 +120,7 @@ export default function ContactCTA() {
             >
               {[
                 { icon: Phone, label: "(330) 752-8971", href: "tel:3307528971" },
-                { icon: MapPin, label: "3490 Ridgewood Rd, Fairlawn, OH 44333", href: "#" },
+                { icon: MapPin, label: "3490 Ridgewood Rd, Suite G, Fairlawn, OH 44333", href: business.mapsUrl },
               ].map(({ icon: Icon, label, href }) => (
                 <a
                   key={label}
@@ -153,8 +163,8 @@ export default function ContactCTA() {
                 </div>
                 <h3 className="text-white font-serif text-2xl mb-3">We'll be in touch.</h3>
                 <p className="text-white/40 text-sm leading-relaxed max-w-xs">
-                  Thanks for reaching out. We typically respond within a few hours
-                  and can usually schedule within a week.
+                  Thanks for reaching out. We'll call or email you to set up a
+                  time for your free inspection.
                 </p>
               </div>
             ) : (
@@ -211,6 +221,41 @@ export default function ContactCTA() {
                     placeholder="Optional — for your written quote"
                     className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/20 text-sm focus:outline-none focus:border-gold/40 transition-colors"
                   />
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div className="flex flex-col gap-1.5">
+                    <label htmlFor="cf-town" className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                      Town
+                    </label>
+                    <input
+                      id="cf-town"
+                      type="text"
+                      autoComplete="address-level2"
+                      value={form.town}
+                      onChange={(e) => setForm({ ...form, town: e.target.value })}
+                      placeholder="e.g. Akron, Fairlawn, Stow"
+                      className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/20 text-sm focus:outline-none focus:border-gold/40 transition-colors"
+                    />
+                  </div>
+                  <div className="flex flex-col gap-1.5">
+                    <label htmlFor="cf-service" className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                      What do you need?
+                    </label>
+                    <select
+                      id="cf-service"
+                      value={form.service}
+                      onChange={(e) => setForm({ ...form, service: e.target.value })}
+                      className="bg-green-dark border border-white/10 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:border-gold/40 transition-colors"
+                    >
+                      <option value="">Not sure yet</option>
+                      {services.map((s) => (
+                        <option key={s.slug} value={s.short}>
+                          {s.short}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
                 </div>
 
                 <div className="flex flex-col gap-1.5">

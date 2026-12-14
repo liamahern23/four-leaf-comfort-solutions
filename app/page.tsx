@@ -14,6 +14,15 @@ import Gallery from "@/components/Gallery";
 import FAQ from "@/components/FAQ";
 import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
+import ServiceAreasStrip from "@/components/ServiceAreasStrip";
+import type { Metadata } from "next";
+import { home } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: { absolute: home.title },
+  description: home.meta,
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
@@ -32,6 +41,7 @@ export default function Home() {
         <AboutCTA />
         <BeforeAfter />
         <Gallery />
+        <ServiceAreasStrip />
         <FAQ />
         <ContactCTA />
       </main>

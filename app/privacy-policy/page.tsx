@@ -3,7 +3,8 @@ import Footer from "@/components/Footer";
 import { ACTIVE_VENDORS } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Four Leaf Comfort Solutions",
+  title: { absolute: "Privacy Policy | Four Leaf Comfort Solutions" },
+  alternates: { canonical: "/privacy-policy" },
   description: "What information Four Leaf Comfort Solutions collects, how we use it, and your choices.",
 };
 

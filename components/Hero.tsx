@@ -11,7 +11,7 @@ const fadeUp = (delay = 0) => ({
 
 const badges = [
   { icon: Home, label: "Family Owned & Operated" },
-  { icon: MapPin, label: "Northeast Ohio" },
+  { icon: MapPin, label: "Based in Fairlawn, OH" },
   { icon: ShieldCheck, label: "Residential Insulation" },
 ];
 
@@ -30,33 +30,34 @@ export default function Hero() {
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-32 pb-24 lg:pt-44 lg:pb-32">
         <div className="max-w-4xl">
           {/* Eyebrow */}
-          <motion.p
+          <motion.h1
             {...fadeUp(0.1)}
             className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-8"
           >
-            Northeast Ohio's Home Comfort Specialists
-          </motion.p>
+            Insulation Contractor · Akron, Fairlawn &amp; Summit County
+          </motion.h1>
 
           {/* Headline */}
-          <motion.h1
+          <motion.p
             {...fadeUp(0.2)}
             className="font-serif text-5xl md:text-6xl lg:text-7xl xl:text-[82px] text-white leading-[1.08] tracking-tight mb-8"
           >
             Your Home Should
-            <br />
+            {" "}<br />
             <span className="text-gold">Feel Right</span>
-            <br />
+            {" "}<br />
             in Every Room.
-          </motion.h1>
+          </motion.p>
 
           {/* Subheadline */}
           <motion.p
             {...fadeUp(0.35)}
             className="text-white/60 text-lg md:text-xl leading-relaxed max-w-2xl mb-12"
           >
-            Four Leaf Comfort Solutions helps Northeast Ohio homeowners fix
-            rooms that are too hot, too cold, or just never comfortable — with
-            honest attic and wall insulation work that makes a real difference.
+            Four Leaf Comfort Solutions is a family-owned insulation company in
+            Fairlawn. We help homeowners in Akron and across Summit County with
+            attic insulation, wall insulation, air sealing and insulation removal,
+            starting with a free inspection and a written quote.
           </motion.p>
 
           {/* CTAs */}

@@ -29,13 +29,13 @@ const steps = [
     icon: Search,
     step: "03",
     title: "Inspect Air Leakage Points",
-    body: "We check top plates, electrical penetrations, plumbing chases, recessed lights, and attic hatch seals — the spots most inspectors skip.",
+    body: "We check top plates, electrical penetrations, plumbing chases, recessed lights and the attic hatch.",
   },
   {
     icon: Wind,
     step: "04",
     title: "Count Baffles & Assess Ventilation",
-    body: "Proper ventilation protects your roof and prevents moisture buildup. We confirm baffles are in place and soffits are clear.",
+    body: "We check whether baffles are in place and whether the soffit vents are clear.",
   },
   {
     icon: DoorOpen,
@@ -53,7 +53,7 @@ const steps = [
     icon: FileText,
     step: "07",
     title: "Clear Written Scope & Quote",
-    body: "Every inspection ends with a written summary of what we found, what we recommend, and exactly what it costs. No vague estimates.",
+    body: "You get a written summary of what we found, what we recommend and what it costs, with each part of the job on its own line.",
   },
 ];
 
@@ -81,7 +81,7 @@ export default function Process() {
             className="font-serif text-4xl md:text-5xl text-charcoal leading-tight"
           >
             A thorough look,
-            <br />
+            {" "}<br />
             start to finish.
           </motion.h2>
           <motion.p

@@ -16,32 +16,32 @@ const problems = [
   {
     icon: Thermometer,
     title: "Upstairs Is Unbearable in Summer",
-    body: "If the second floor is 10–15° warmer than the main floor, your attic insulation is the problem — not your HVAC.",
+    body: "A second floor that runs much warmer than the main floor often points to the attic: thin insulation, air leaks, or both.",
   },
   {
     icon: Wind,
     title: "Cold Bedrooms in Winter",
-    body: "Exterior walls without insulation turn bedrooms into iceboxes. Dense pack insulation changes that fast.",
+    body: "Many older homes have exterior walls with little or no insulation. Existing walls can be insulated without tearing them out.",
   },
   {
     icon: DoorOpen,
     title: "Drafts You Can't Track Down",
-    body: "Most drafts come from air leaks around top plates, electrical penetrations, and attic hatches — not windows.",
+    body: "Drafts often come from air leaks around top plates, electrical penetrations and attic hatches, not just windows.",
   },
   {
     icon: Gauge,
     title: "HVAC Running Constantly",
-    body: "Your system works overtime because conditioned air is leaking out faster than it can keep up. Sealing and insulating fixes the source.",
+    body: "When conditioned air leaks into the attic, your system has to replace it. An inspection shows where the leaks and thin spots are.",
   },
   {
     icon: Layers,
     title: "Old, Thin, or Settled Insulation",
-    body: "Insulation compresses over time and loses R-value. Homes built before 2000 almost always need more.",
+    body: "Loose-fill insulation settles over time, and many older attics were insulated to lower standards than today's.",
   },
   {
     icon: AlertTriangle,
     title: "Poor Attic Ventilation",
-    body: "Blocked soffits and missing baffles trap heat and moisture, shortening roof life and making the whole house harder to cool.",
+    body: "Old insulation pushed against the soffit vents blocks the air that's supposed to enter the attic at the eaves.",
   },
 ];
 
@@ -69,7 +69,7 @@ export default function Problems() {
             className="font-serif text-4xl md:text-5xl text-charcoal leading-tight"
           >
             These aren't quirks.
-            <br />
+            {" "}<br />
             They're fixable problems.
           </motion.h2>
           <motion.p

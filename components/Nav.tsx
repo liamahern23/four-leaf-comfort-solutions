@@ -5,16 +5,20 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import Image from "next/image";
 
-const links = [
-  { label: "About", href: "#about" },
-  { label: "Our Process", href: "#process" },
+// Section links point at the home page; other pages pass home="/" so they lead back to it.
+const sectionLinks = [
   { label: "Services", href: "#services" },
-  { label: "Why Us", href: "#why" },
+  { label: "Our Process", href: "#process" },
+  { label: "About", href: "#about" },
   { label: "Our Work", href: "#our-work" },
   { label: "FAQ", href: "#faq" },
 ];
 
-export default function Nav() {
+export default function Nav({ home = "" }: { home?: string }) {
+  const links = [
+    ...sectionLinks.map((l) => ({ ...l, href: home + l.href })),
+    { label: "Service Areas", href: "/service-areas" },
+  ];
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 

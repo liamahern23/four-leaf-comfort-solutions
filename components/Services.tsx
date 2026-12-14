@@ -8,41 +8,46 @@ const services = [
   {
     number: "01",
     title: "Attic Insulation",
-    subtitle: "Blown-in & Batts",
-    body: "We install blown-in cellulose or fiberglass insulation to bring your attic up to the R-49 target for our climate zone — or as close as your space allows. Every job starts with air sealing first.",
-    detail: "Most impactful upgrade for comfort & energy use",
+    href: "/attic-insulation",
+    subtitle: "Blown-In",
+    body: "We blow in fiberglass or cellulose insulation, sized from the product's coverage chart for the R-value on your quote. DOE recommends R-49 to R-60 for attics in our climate zone.",
+    detail: "Free inspection & written quote",
     accent: true,
   },
   {
     number: "02",
     title: "Wall Insulation",
-    subtitle: "Dense Pack",
-    body: "We drill small holes in your exterior walls, blow in dense-pack insulation, and patch clean. No major renovation required. Ideal for cold bedrooms, drafty rooms, or older homes with hollow walls.",
-    detail: "Minimal disruption, lasting results",
+    href: "/wall-insulation",
+    subtitle: "Existing Walls",
+    body: "We drill small holes into each stud bay, blow in insulation and patch the holes, without removing the walls. For older homes with hollow or partly filled exterior walls.",
+    detail: "No wall removal",
     accent: false,
   },
   {
     number: "03",
     title: "Air Sealing",
+    href: "/air-sealing",
     subtitle: "Top Plates & Penetrations",
-    body: "Air sealing is often more valuable than insulation alone. We seal around electrical boxes, plumbing penetrations, top plates, dropped ceilings, and any other attic bypasses before adding insulation.",
-    detail: "Required step before new insulation",
+    body: "We seal around electrical boxes, plumbing penetrations, top plates, dropped ceilings and other attic bypasses. When it's on your quote, it's done before insulation goes in.",
+    detail: "Quoted from what we find",
     accent: false,
   },
   {
     number: "04",
     title: "Baffles & Ventilation",
-    subtitle: "Soffit to Ridge",
-    body: "Baffles keep soffit vents clear so fresh air can move through your attic. Without them, blown insulation blocks the intake and creates moisture and heat problems. We install them right the first time.",
-    detail: "Protects your roof and insulation investment",
+    href: "/attic-baffles-ventilation",
+    subtitle: "At the Eaves",
+    body: "Baffles hold blown insulation back from the soffit vents so outside air can enter the attic at the eaves. We check the eaves on every inspection and quote baffles where they're needed.",
+    detail: "Installed where needed",
     accent: false,
   },
   {
     number: "05",
     title: "Insulation Removal",
+    href: "/insulation-removal",
     subtitle: "Old, Damaged, or Contaminated",
-    body: "Old blown insulation with rodent damage, moisture staining, or simply too many years of compaction sometimes needs to come out before new material goes in. We handle removal cleanly and completely.",
-    detail: "Full removal & disposal included",
+    body: "Old insulation with rodent damage, moisture staining or heavy compaction sometimes needs to come out before new material goes in. We vacuum it out, bag it and haul it away.",
+    detail: "Removal & haul-away",
     accent: false,
   },
 ];
@@ -72,7 +77,7 @@ export default function Services() {
               className="font-serif text-4xl md:text-5xl text-charcoal leading-tight"
             >
               Residential insulation,
-              <br />
+              {" "}<br />
               done properly.
             </motion.h2>
           </div>
@@ -90,7 +95,8 @@ export default function Services() {
         {/* Services list */}
         <div className="flex flex-col gap-4">
           {services.map((s, i) => (
-            <motion.div
+            <motion.a
+              href={s.href}
               key={s.number}
               initial={{ opacity: 0, y: 24 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -99,7 +105,7 @@ export default function Services() {
                 delay: 0.1 + i * 0.1,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className={`group rounded-2xl p-7 lg:p-9 border transition-all duration-300 cursor-default ${
+              className={`group rounded-2xl p-7 lg:p-9 border transition-all duration-300 cursor-pointer block ${
                 s.accent
                   ? "bg-white border-green/30 shadow-md shadow-green/8"
                   : "bg-white border-cream-warm hover:border-green/20 hover:shadow-lg hover:shadow-green/5"
@@ -155,13 +161,13 @@ export default function Services() {
                   </span>
                   <ArrowRight
                     size={16}
-                    className={`opacity-0 group-hover:opacity-100 transition-opacity ${
+                    className={`opacity-60 group-hover:opacity-100 transition-opacity ${
                       s.accent ? "text-gold" : "text-green-dark"
                     }`}
                   />
                 </div>
               </div>
-            </motion.div>
+            </motion.a>
           ))}
         </div>
       </div>

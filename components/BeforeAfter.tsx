@@ -91,7 +91,7 @@ export default function BeforeAfter() {
             className="font-serif text-4xl md:text-5xl text-charcoal leading-tight"
           >
             Before we leave,
-            <br />
+            {" "}<br />
             you'll see the difference.
           </motion.h2>
         </div>

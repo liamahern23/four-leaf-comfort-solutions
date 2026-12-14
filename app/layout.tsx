@@ -1,13 +1,24 @@
 import type { Metadata } from "next";
 import Tracking from "@/components/Tracking";
+import JsonLd from "@/components/JsonLd";
+import MobileCallBar from "@/components/MobileCallBar";
+import { SITE, home, businessSchema } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Four Leaf Comfort Solutions | Residential Insulation — Northeast Ohio",
-  description:
-    "Family-owned residential insulation company serving Northeast Ohio. Attic insulation, wall insulation, air sealing, and more. Schedule your free home inspection today.",
-  keywords:
-    "insulation company northeast ohio, attic insulation, wall insulation, air sealing, residential insulation, home comfort",
+  metadataBase: new URL(SITE),
+  title: { default: home.title, template: "%s | Four Leaf Comfort Solutions" },
+  description: home.meta,
+  openGraph: {
+    type: "website",
+    siteName: "Four Leaf Comfort Solutions",
+    locale: "en_US",
+    title: home.title,
+    description: home.meta,
+    url: "/",
+  },
+  twitter: { card: "summary_large_image" },
+  formatDetection: { telephone: true },
   // Ownership checks for Search Console and Meta. Each tag appears only once its value is set.
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION,
@@ -33,7 +44,9 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <JsonLd data={businessSchema()} />
         {children}
+        <MobileCallBar />
         <Tracking />
       </body>
     </html>

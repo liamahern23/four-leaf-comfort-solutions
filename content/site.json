@@ -1,0 +1,516 @@
+{
+ "business": {
+  "name": "Four Leaf Comfort Solutions",
+  "legalName": "Four Leaf Comfort Solutions LLC",
+  "phone": "(330) 752-8971",
+  "phoneE164": "+1-330-752-8971",
+  "street": "3490 Ridgewood Rd, Suite G",
+  "city": "Fairlawn",
+  "region": "OH",
+  "zip": "44333",
+  "lat": 41.109762,
+  "lng": -81.638721,
+  "hours": "Monday to Friday, 8 AM to 6 PM",
+  "facebook": "https://www.facebook.com/profile.php?id=61591346887483",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Four+Leaf+Comfort+Solutions+3490+Ridgewood+Rd+Fairlawn+OH+44333",
+  "site": "https://fourleafcomfortsolution.com"
+ },
+ "services": [
+  {
+   "slug": "attic-insulation",
+   "name": "Blown-In Attic Insulation",
+   "short": "Attic Insulation",
+   "title": "Blown-In Attic Insulation in Akron, OH | Four Leaf",
+   "meta": "Blown-in attic insulation for Akron, Fairlawn and Summit County homes, sized to the R-value on your written quote. Family-owned. Free inspection.",
+   "h1": "Blown-In Attic Insulation in Akron & Fairlawn",
+   "lede": "We add blown-in fiberglass or cellulose insulation to existing attics in Akron, Fairlawn and across Summit County. Every job starts with a free inspection and a written scope and price.",
+   "gbp": "Blown-in fiberglass or cellulose insulation for existing attics in Akron, Fairlawn and Summit County. We measure the attic and the insulation you have now, then quote a target R-value. Depth comes from the product's coverage chart. Free inspection and written quote.",
+   "image": {
+    "src": "/images/site/attic-inspection-existing-insulation.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Flashlight on thin, uneven existing insulation in an attic during an inspection",
+    "caption": "Existing insulation found on an inspection. This is what we're asked to look at, not our installation."
+   },
+   "sections": [
+    {
+     "h": "How much attic insulation does a Northeast Ohio home need?",
+     "p": [
+      "Summit County is in climate zone 5. For an uninsulated attic in this zone, the U.S. Department of Energy recommends R-49 to R-60. For an attic that already has 3 to 4 inches, it recommends adding R-38 to R-49.",
+      "How deep that is depends on the product. Every bag of loose-fill insulation carries a coverage chart, required by the Federal Trade Commission, that lists the minimum thickness and the number of bags needed for each R-value. We size the job from the chart for the material and R-value on your quote."
+     ]
+    },
+    {
+     "h": "What happens on the inspection",
+     "list": [
+      "We measure the attic's square footage.",
+      "We check the depth and type of the insulation that's there now in several spots.",
+      "We look for air leaks at top plates, wiring and plumbing penetrations, recessed lights and the attic hatch.",
+      "We check the soffit vents and whether baffles are in place.",
+      "You get a written scope and price. If air sealing, baffles or removal are needed, they're listed as their own line items."
+     ]
+    },
+    {
+     "h": "Fiberglass or cellulose?",
+     "p": [
+      "Both are blown in as loose fill, and both are rated by R-value per inch on the bag. Which one fits depends on the attic, what's already up there and your preference. We'll explain the options on your quote."
+     ]
+    },
+    {
+     "h": "Ask any installer for this in writing",
+     "p": [
+      "The FTC's R-Value Rule requires insulation installers to give you a receipt that shows the R-value and how much was installed. Whoever you hire, ask for the target R-value, the product and the coverage area in writing before work starts."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to remove my old attic insulation first?",
+     "a": "Not usually. Dry, clean insulation can often stay, with new material added on top. Insulation that is wet, moldy or contaminated by animals should come out first, and vermiculite should be tested before anyone disturbs it."
+    },
+    {
+     "q": "How do I know how much insulation I have now?",
+     "a": "Measure the depth in a few places and note the type. Or book a free inspection and we'll measure it and tell you what we find."
+    },
+    {
+     "q": "How much does attic insulation cost?",
+     "a": "It depends on the attic's size, what's there now, the target R-value and whether anything has to be removed or sealed first. That's why we measure before we price. The inspection and written quote are free."
+    }
+   ],
+   "related": [
+    "air-sealing",
+    "attic-baffles-ventilation",
+    "insulation-removal"
+   ]
+  },
+  {
+   "slug": "wall-insulation",
+   "name": "Wall Insulation for Existing Homes",
+   "short": "Wall Insulation",
+   "title": "Wall Insulation for Existing Homes, Akron OH | Four Leaf",
+   "meta": "Insulation blown into the exterior walls of existing Akron-area homes through small drilled holes, without removing walls. Free inspection and quote.",
+   "h1": "Wall Insulation for Existing Homes in Akron & Summit County",
+   "lede": "Many older Northeast Ohio homes have exterior walls with little or no insulation. We insulate existing walls by drilling small holes, filling each stud bay with blown insulation and patching the holes, without removing the walls.",
+   "gbp": "Insulation for the exterior walls of existing homes. We drill small holes from outside or inside, fill each stud bay with blown insulation and patch the holes, with no wall removal. We check for knob-and-tube wiring first. Free inspection and written quote.",
+   "image": {
+    "src": "/images/site/insulation-blowing-machine.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Four Leaf insulation blowing machine in the shop",
+    "caption": "One of our insulation blowing machines."
+   },
+   "sections": [
+    {
+     "h": "How existing walls are insulated",
+     "p": [
+      "We drill a small hole into each stud bay, either through the siding outside or through the plaster or drywall inside, depending on the house. We blow insulation into the cavity until it's filled, then plug and patch the holes. The material is chosen for your walls and listed on your quote."
+     ]
+    },
+    {
+     "h": "What we check first",
+     "list": [
+      "Knob-and-tube wiring. The National Electrical Code doesn't allow insulation to surround concealed knob-and-tube wiring, so if we find it, an electrician needs to evaluate it before the walls are insulated.",
+      "Vermiculite in the attic or walls. The EPA advises not disturbing it and having it handled by trained professionals.",
+      "Fire blocking, framing and existing insulation, which decide how each bay is drilled and filled.",
+      "Moisture or damage in the walls, which has to be fixed first."
+     ]
+    },
+    {
+     "h": "Which homes are good candidates?",
+     "p": [
+      "Homes with hollow or partly filled exterior walls, which are common in older Akron-area houses. We confirm what's in the walls on the inspection before we quote."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Do you drill from the inside or the outside?",
+     "a": "It depends on the siding, the interior finish and what does the least damage on your house. We'll explain the plan on your quote."
+    },
+    {
+     "q": "What material do you use in walls?",
+     "a": "It depends on the wall. We'll tell you the product we recommend and why, in writing, before any work is scheduled."
+    },
+    {
+     "q": "How much does wall insulation cost?",
+     "a": "It depends on how many walls, the siding or interior finish we drill through and the material. We measure first and give you a written price."
+    }
+   ],
+   "related": [
+    "attic-insulation",
+    "air-sealing",
+    "insulation-removal"
+   ]
+  },
+  {
+   "slug": "air-sealing",
+   "name": "Attic Air Sealing",
+   "short": "Air Sealing",
+   "title": "Attic Air Sealing in Akron & Fairlawn, OH | Four Leaf",
+   "meta": "Attic air sealing at top plates, wiring, plumbing chases, recessed lights and hatches, quoted from a free inspection. Family-owned, Fairlawn-based.",
+   "h1": "Attic Air Sealing in Akron & Fairlawn",
+   "lede": "Gaps in the attic floor let air move between your living space and the attic. Air sealing closes those gaps with foam, caulk and other materials. When it's on your quote, we do it before new insulation goes in.",
+   "gbp": "Air sealing of the attic floor at top plates, wiring and plumbing penetrations, recessed lights and the attic hatch, using foam, caulk and other materials. When it's part of your quote, it's done before insulation goes in. Akron, Fairlawn and Summit County. Free inspection.",
+   "image": {
+    "src": "/images/site/open-attic-after-insulation-removal.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Attic floor with ceiling drywall and top plates exposed after old insulation was removed",
+    "caption": "An attic floor after the old insulation came out, with the top plates and penetrations exposed."
+   },
+   "image2": {
+    "src": "/images/site/thermal-camera-inspection.jpg",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Thermal camera pointed at a window wall during a home inspection",
+    "caption": "A thermal camera can help show where air is moving."
+   },
+   "sections": [
+    {
+     "h": "Where attic air leaks are",
+     "list": [
+      "Top plates of interior and exterior walls",
+      "Holes for wiring, plumbing vents and ductwork",
+      "Recessed lights and bathroom fans",
+      "Chases and soffits over cabinets or stairways",
+      "The attic hatch or pull-down stairs"
+     ]
+    },
+    {
+     "h": "Why sealing comes before insulating",
+     "p": [
+      "ENERGY STAR recommends sealing air leaks before adding insulation, because once new insulation is blown in, the gaps underneath are buried and hard to reach. When air sealing is on your quote, it's the first step."
+     ]
+    },
+    {
+     "h": "Is air sealing included?",
+     "p": [
+      "It's quoted from what we find. Your written scope lists air sealing as its own line, so you can see exactly what's being sealed."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "What materials do you use for air sealing?",
+     "a": "Spray foam for larger gaps and penetrations, caulk for smaller cracks, and rigid materials where a gap is too big to foam. Recessed lights and flues need materials rated for heat, which we'll note on the quote."
+    },
+    {
+     "q": "Can I air seal without adding insulation?",
+     "a": "Yes. Air sealing is quoted separately, so it can be done on its own."
+    }
+   ],
+   "related": [
+    "attic-insulation",
+    "attic-baffles-ventilation",
+    "wall-insulation"
+   ]
+  },
+  {
+   "slug": "attic-baffles-ventilation",
+   "name": "Attic Baffles & Soffit Ventilation",
+   "short": "Baffles & Ventilation",
+   "title": "Attic Baffles & Soffit Vents in Akron, OH | Four Leaf",
+   "meta": "Attic baffles that keep blown insulation from covering soffit vents, installed where the inspection shows they're needed. Akron and Summit County.",
+   "h1": "Attic Baffles & Soffit Ventilation in Akron",
+   "lede": "In a vented attic, outside air comes in through the soffit vents at the eaves. Baffles hold insulation back from those vents. We check every vented eave on the inspection and quote baffles where they're needed.",
+   "gbp": "Baffles (rafter vents) at the eaves hold blown insulation back from the soffit vents in a vented attic. We check the eaves on every inspection and quote baffles where they're needed. Akron, Fairlawn and Summit County. Free inspection and written quote.",
+   "image": {
+    "src": "/images/site/attic-baffles-at-eaves.jpg",
+    "w": 720,
+    "h": 1280,
+    "alt": "Baffles installed at the eaves of an attic",
+    "caption": "Baffles installed by our crew at the eaves. The older insulation in front was already in the attic, not our installation."
+   },
+   "sections": [
+    {
+     "h": "What baffles do",
+     "p": [
+      "Where an attic has soffit vents, the building code (IRC R806.3) requires that insulation not block the free flow of air, with at least a 1-inch space between the insulation and the roof deck at the vent. Baffles hold that space open so insulation can go all the way to the outside wall."
+     ]
+    },
+    {
+     "h": "What we check",
+     "list": [
+      "Whether the eaves have soffit vents and whether they're open",
+      "Whether old insulation is already covering them",
+      "Whether baffles are already in place and in good shape",
+      "Bath fan and other exhaust ducts that end in the attic"
+     ]
+    },
+    {
+     "h": "Are baffles part of every job?",
+     "p": [
+      "No. They're quoted where the attic needs them. Some roofs have no soffit vents, and some attics already have baffles in good shape."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Do baffles fix attic moisture problems?",
+     "a": "Not on their own. Attic moisture can come from several sources, including air leaks and exhaust fans that end in the attic. Baffles keep insulation away from the intake vents. If we see signs of moisture, we'll point them out."
+    }
+   ],
+   "related": [
+    "attic-insulation",
+    "air-sealing",
+    "insulation-removal"
+   ]
+  },
+  {
+   "slug": "insulation-removal",
+   "name": "Insulation Removal",
+   "short": "Insulation Removal",
+   "title": "Attic Insulation Removal in Akron, OH | Four Leaf",
+   "meta": "Removal of old, wet or rodent-contaminated attic insulation in Akron and Summit County. Vacuumed out, bagged and hauled away. Free inspection.",
+   "h1": "Attic Insulation Removal in Akron & Summit County",
+   "lede": "Some old insulation needs to come out before anything new goes in. We vacuum it out of the attic, bag it and haul it away.",
+   "gbp": "Removal of old attic insulation that is wet, damaged or contaminated by rodents or other animals. We vacuum it out, bag it and haul it away. New insulation, air sealing or baffles are quoted separately if you need them. Akron and Summit County. Free inspection.",
+   "image": {
+    "src": "/images/site/removing-old-cellulose-insulation.jpg",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Old cellulose insulation in an attic being removed with a vacuum hose",
+    "caption": "Old cellulose being removed from an attic. The old insulation was not ours."
+   },
+   "image2": {
+    "src": "/images/site/rodent-damaged-attic-insulation.jpg",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Tunnel through old cellulose insulation next to a ceiling joist",
+    "caption": "Rodent tunnels in old cellulose, found on an inspection."
+   },
+   "sections": [
+    {
+     "h": "When insulation should come out",
+     "list": [
+      "It's been wet, or it's stained or matted",
+      "It has rodent droppings, nesting or tunnels",
+      "There's mold on it or on the roof deck above",
+      "It needs to come out so the attic floor can be air sealed"
+     ]
+    },
+    {
+     "h": "Vermiculite is different",
+     "p": [
+      "Vermiculite is a pebbly, gray-brown or gold loose fill. The EPA says some vermiculite contains asbestos and advises leaving it undisturbed and having it handled by trained professionals. If we find it, we'll stop and recommend testing."
+     ]
+    },
+    {
+     "h": "Animals first, then removal",
+     "p": [
+      "If mice, squirrels or raccoons are still getting in, the entry points need to be closed first, usually by a pest control company. The CDC advises against sweeping or vacuuming rodent droppings without precautions, so we plan contaminated removals accordingly."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Is removal included with new insulation?",
+     "a": "Removal is its own line on your written quote. It's priced from the attic's size and what has to come out."
+    },
+    {
+     "q": "Where does the old insulation go?",
+     "a": "We bag it and haul it away for disposal."
+    }
+   ],
+   "related": [
+    "attic-insulation",
+    "air-sealing",
+    "attic-baffles-ventilation"
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "slug": "akron-oh",
+   "city": "Akron",
+   "title": "Insulation Contractor in Akron, OH | Four Leaf",
+   "meta": "Attic and wall insulation for Akron homes, from 1920s colonials to post-war Capes. Air sealing, baffles and removal. Free inspection, written quote.",
+   "h1": "Insulation Contractor in Akron, OH",
+   "image": {
+    "src": "/images/site/four-leaf-insulation-truck.jpg",
+    "w": 1600,
+    "h": 950,
+    "alt": "Four Leaf Comfort Solutions box truck listing attic insulation, wall insulation, air sealing and insulation removal",
+    "caption": "Our truck, based a few minutes from Akron in Fairlawn."
+   },
+   "intro": [
+    "Akron's houses are old by Ohio standards. The Census Bureau's American Community Survey puts the median Akron home's build year at about 1954, so many attics and walls were insulated to the standards of another era, or not at all. Four Leaf Comfort Solutions is a family-owned insulation company based just west of the city in Fairlawn. We inspect and insulate existing Akron homes."
+   ],
+   "sections": [
+    {
+     "h": "Akron homes, by era",
+     "sub": [
+      {
+       "h": "1910s to 1920s: colonials, foursquares and worker cottages",
+       "p": [
+        "Neighborhoods like Goodyear Heights, Firestone Park, Highland Square and West Hill are full of homes from the rubber-boom years. Many were built with balloon framing, where wall cavities can run from the basement to the attic without a break. On an inspection we look at whether the tops of those cavities are open to the attic, and whether the walls are hollow.",
+        "Two cautions for this era: knob-and-tube wiring, which code doesn't allow to be buried in insulation until an electrician has evaluated it, and vermiculite, which the EPA advises leaving undisturbed until it's tested."
+       ]
+      },
+      {
+       "h": "1940s to 1950s: Cape Cods and bungalows",
+       "p": [
+        "A Cape's finished upstairs rooms are surrounded by knee walls, sloped ceilings and small side attics. Each of those spaces is part of the insulation picture, not just the flat attic at the top, so we ask to see all of them."
+       ]
+      },
+      {
+       "h": "1950s to 1960s: ranches",
+       "p": [
+        "Ranches usually have simple, open attics. Common issues are settled insulation, soffit vents covered by old material and an uninsulated attic hatch."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "The R-value target for Akron attics",
+     "p": [
+      "Summit County is in climate zone 5. The U.S. Department of Energy recommends R-49 to R-60 for an uninsulated attic here, or adding R-38 to R-49 where 3 to 4 inches already exist. How deep that is depends on the product. Every bag of loose-fill insulation carries a coverage chart, required by the Federal Trade Commission, that lists the minimum thickness and the number of bags needed for each R-value. We size the job from the chart for the material and R-value on your quote."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Can you insulate plaster walls?",
+     "a": "Usually, yes. We drill small holes through the siding outside or the plaster inside, whichever suits the house, fill each stud bay and patch the holes. We check for knob-and-tube wiring before we quote."
+    },
+    {
+     "q": "Which parts of Akron do you serve?",
+     "a": "All of Akron, including Goodyear Heights, Firestone Park, Highland Square, West Hill, Ellet, Kenmore, North Hill and the Merriman Valley, plus nearby Fairlawn, Copley, Bath, Cuyahoga Falls, Tallmadge, Barberton and Norton."
+    },
+    {
+     "q": "How much does insulation cost in Akron?",
+     "a": "It depends on the size of the attic or walls, what's there now and whether anything has to be removed or sealed first. That's why we measure before we price. The inspection and written quote are free."
+    }
+   ],
+   "nearby": [
+    "fairlawn-oh"
+   ]
+  },
+  {
+   "slug": "fairlawn-oh",
+   "city": "Fairlawn",
+   "title": "Insulation Company in Fairlawn, OH | Four Leaf",
+   "meta": "Fairlawn-based, family-owned insulation company. Attic insulation for ranches, split-levels and colonials, plus air sealing and removal. Free inspection.",
+   "h1": "Insulation Company in Fairlawn, OH",
+   "image": {
+    "src": "/images/site/four-leaf-office-sign-fairlawn.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Four Leaf Comfort Solutions on the office building sign on Ridgewood Road in Fairlawn",
+    "caption": "Our office on Ridgewood Road in Fairlawn."
+   },
+   "intro": [
+    "Four Leaf Comfort Solutions is based in Fairlawn, on Ridgewood Road. We're a family-owned residential insulation company. Most Fairlawn homes were built after World War II; the Census Bureau's survey puts the median at about 1973. That means ranches, split-levels and colonials whose original insulation may have been settling for decades."
+   ],
+   "sections": [
+    {
+     "h": "Split-levels: the attic comes in pieces",
+     "p": [
+      "A split-level rarely has one attic. There's usually a section over the upper bedrooms, another over the main living area at a different height, and sometimes one over the garage wing. Each is reached differently, and the smaller ones are easy to miss. On an inspection we look for every section and measure each one."
+     ]
+    },
+    {
+     "h": "Colonials: one attic over every bedroom",
+     "p": [
+      "In a two-story colonial, the whole second floor sits under one attic. Recessed lights, bath fans and the top plates of interior walls are common leak points there. A room over the garage adds a garage ceiling and knee walls to check."
+     ]
+    },
+    {
+     "h": "Ranches: long eaves",
+     "p": [
+      "Fairlawn's ranches have wide, open attics. The thing to check is the edges, where old insulation can cover the soffit vents. If baffles are needed, they're listed on your quote."
+     ]
+    },
+    {
+     "h": "The R-value target for Fairlawn attics",
+     "p": [
+      "Fairlawn is in climate zone 5, where the U.S. Department of Energy recommends R-49 to R-60 for an uninsulated attic. How deep that is depends on the product. Every bag of loose-fill insulation carries a coverage chart, required by the Federal Trade Commission, that lists the minimum thickness and the number of bags needed for each R-value. We size the job from the chart for the material and R-value on your quote."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Are you actually local?",
+     "a": "Yes. Our office is in Fairlawn, and the company is family-owned by brothers Liam and Aidan Ahern. Our father has more than 25 years in the insulation industry. There's no franchise or national call center behind us."
+    },
+    {
+     "q": "My upstairs is hot. Is it insulation or my air conditioner?",
+     "a": "It can be either, or both. Attic insulation and air leaks are part of it in many homes, and ductwork or the HVAC system can be too. We don't work on HVAC. We'll tell you what we see in the attic."
+    },
+    {
+     "q": "Do you also work in Bath, Copley and Montrose?",
+     "a": "Yes. We serve all of Fairlawn and nearby communities, including Bath Township, Copley, Akron's west side and the Montrose area."
+    }
+   ],
+   "nearby": [
+    "akron-oh"
+   ]
+  }
+ ],
+ "serviceArea": [
+  "Akron",
+  "Fairlawn",
+  "Bath Township",
+  "Copley Township",
+  "Cuyahoga Falls",
+  "Stow",
+  "Hudson",
+  "Tallmadge",
+  "Munroe Falls",
+  "Barberton",
+  "Norton",
+  "Green",
+  "Uniontown",
+  "North Canton",
+  "Canton",
+  "Wadsworth",
+  "Medina",
+  "Kent",
+  "Richfield",
+  "Macedonia"
+ ],
+ "counties": [
+  "Summit",
+  "Medina",
+  "Portage",
+  "Stark"
+ ],
+ "home": {
+  "title": "Insulation Contractor in Akron & Fairlawn, OH | Four Leaf",
+  "meta": "Family-owned insulation company in Fairlawn serving Akron and Summit County. Attic and wall insulation, air sealing, baffles, removal. Free inspection."
+ },
+ "areasPage": {
+  "title": "Service Areas: Akron, Fairlawn & Summit County | Four Leaf",
+  "meta": "Four Leaf Comfort Solutions serves homeowners in Akron, Fairlawn and across Summit, Medina, Portage and Stark counties. Free insulation inspection."
+ },
+ "homeFaqs": [
+  {
+   "q": "How do I know if I need more insulation?",
+   "a": "Common signs are rooms that run warmer or cooler than the rest of the house, an attic where you can see the tops of the ceiling joists, or an attic nobody has looked at in years. An inspection tells you what's actually there."
+  },
+  {
+   "q": "Do you offer free inspections?",
+   "a": "Yes. We measure your attic, check the insulation you have in several spots, look for air leaks, and look at any problem walls. You get a written scope and price, and there's no obligation."
+  },
+  {
+   "q": "Do you insulate existing walls?",
+   "a": "Yes. We drill small holes into each stud bay from outside or inside, blow in insulation and patch the holes, without removing the walls. The material is chosen for your walls and listed on the quote."
+  },
+  {
+   "q": "Do you remove old insulation?",
+   "a": "Yes. When old insulation is wet, damaged or contaminated by animals, we vacuum it out, bag it and haul it away. Removal is listed on your quote as its own line."
+  },
+  {
+   "q": "How long does a job take?",
+   "a": "It depends on the size of the attic or the number of walls, and on what has to be removed or sealed first. We'll give you the schedule when we quote the work."
+  },
+  {
+   "q": "How does pricing work?",
+   "a": "We measure first, then give you a written scope and price before any work is scheduled. Each part of the job, such as air sealing, baffles or removal, is its own line, so you can see what you're paying for."
+  },
+  {
+   "q": "What areas do you serve?",
+   "a": "Akron, Fairlawn and communities across Summit, Medina, Portage and Stark counties. See the service areas page for the full list."
+  }
+ ]
+}
