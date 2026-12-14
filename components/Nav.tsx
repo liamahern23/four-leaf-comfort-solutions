@@ -29,7 +29,7 @@ export default function Nav() {
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? "bg-green/92 backdrop-blur-md shadow-md shadow-black/10"
+            ? "bg-green/[0.92] backdrop-blur-md shadow-md shadow-black/10"
             : "bg-transparent"
         }`}
       >
@@ -77,14 +77,25 @@ export default function Nav() {
               </a>
             </div>
 
-            {/* Mobile menu button */}
-            <button
-              onClick={() => setOpen(!open)}
-              className="lg:hidden text-white p-2"
-              aria-label="Toggle menu"
-            >
-              {open ? <X size={22} /> : <Menu size={22} />}
-            </button>
+            {/* Mobile: tap-to-call + menu button */}
+            <div className="flex lg:hidden items-center gap-2">
+              <a
+                href="tel:3307528971"
+                data-loc="header_mobile"
+                aria-label="Call Four Leaf Comfort Solutions at (330) 752-8971"
+                className="flex items-center gap-2 bg-gold text-green-dark text-sm font-semibold px-4 py-2.5 rounded-full"
+              >
+                <Phone size={16} />
+                Call
+              </a>
+              <button
+                onClick={() => setOpen(!open)}
+                className="text-white p-2"
+                aria-label="Toggle menu"
+              >
+                {open ? <X size={22} /> : <Menu size={22} />}
+              </button>
+            </div>
           </div>
         </div>
       </header>
