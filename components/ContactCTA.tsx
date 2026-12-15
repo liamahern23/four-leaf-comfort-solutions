@@ -87,7 +87,7 @@ export default function ContactCTA({
               initial={{ opacity: 0 }}
               animate={inView ? { opacity: 1 } : {}}
               transition={{ duration: 0.5 }}
-              className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-4"
+              className="text-gold-pale text-xs font-semibold tracking-[0.2em] uppercase mb-4"
             >
               Get Started
             </motion.p>
@@ -183,49 +183,52 @@ export default function ContactCTA({
                 )}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div className="flex flex-col gap-1.5">
-                    <label className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                    <label htmlFor="cf-name" className="text-white/70 text-xs font-medium tracking-wide uppercase">
                       Name
                     </label>
                     <input
+                      id="cf-name"
                       type="text"
                       required
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
                       placeholder="Your full name"
-                      className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/20 text-sm focus:outline-none focus:border-gold/40 transition-colors"
+                      className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/40 text-sm focus:outline-none focus:border-gold/40 transition-colors"
                     />
                   </div>
                   <div className="flex flex-col gap-1.5">
-                    <label className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                    <label htmlFor="cf-phone" className="text-white/70 text-xs font-medium tracking-wide uppercase">
                       Phone
                     </label>
                     <input
+                      id="cf-phone"
                       type="tel"
                       required
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
                       placeholder="Best number to reach you"
-                      className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/20 text-sm focus:outline-none focus:border-gold/40 transition-colors"
+                      className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/40 text-sm focus:outline-none focus:border-gold/40 transition-colors"
                     />
                   </div>
                 </div>
 
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                  <label htmlFor="cf-email" className="text-white/70 text-xs font-medium tracking-wide uppercase">
                     Email
                   </label>
                   <input
+                      id="cf-email"
                     type="email"
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
                     placeholder="Optional — for your written quote"
-                    className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/20 text-sm focus:outline-none focus:border-gold/40 transition-colors"
+                    className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/40 text-sm focus:outline-none focus:border-gold/40 transition-colors"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div className="flex flex-col gap-1.5">
-                    <label htmlFor="cf-town" className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                    <label htmlFor="cf-town" className="text-white/70 text-xs font-medium tracking-wide uppercase">
                       Town
                     </label>
                     <input
@@ -235,11 +238,11 @@ export default function ContactCTA({
                       value={form.town}
                       onChange={(e) => setForm({ ...form, town: e.target.value })}
                       placeholder="e.g. Akron, Fairlawn, Stow"
-                      className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/20 text-sm focus:outline-none focus:border-gold/40 transition-colors"
+                      className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/40 text-sm focus:outline-none focus:border-gold/40 transition-colors"
                     />
                   </div>
                   <div className="flex flex-col gap-1.5">
-                    <label htmlFor="cf-service" className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                    <label htmlFor="cf-service" className="text-white/70 text-xs font-medium tracking-wide uppercase">
                       What do you need?
                     </label>
                     <select
@@ -259,15 +262,16 @@ export default function ContactCTA({
                 </div>
 
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-white/40 text-xs font-medium tracking-wide uppercase">
+                  <label htmlFor="cf-message" className="text-white/70 text-xs font-medium tracking-wide uppercase">
                     Tell Us About Your Home
                   </label>
                   <textarea
+                      id="cf-message"
                     rows={4}
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
                     placeholder="Which rooms bother you most? Hot upstairs? Cold bedroom? Drafts? Anything helps."
-                    className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/20 text-sm focus:outline-none focus:border-gold/40 transition-colors resize-none"
+                    className="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-white/40 text-sm focus:outline-none focus:border-gold/40 transition-colors resize-none"
                   />
                 </div>
 

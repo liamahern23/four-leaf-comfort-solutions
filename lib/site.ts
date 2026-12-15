@@ -46,6 +46,10 @@ export function businessSchema() {
     description:
       "Family-owned residential insulation company in Fairlawn, Ohio: attic insulation, insulation for existing walls, air sealing, attic baffles and insulation removal.",
     foundingDate: "2026-01",
+    founder: [
+      { "@type": "Person", name: "Liam Ahern" },
+      { "@type": "Person", name: "Aidan Ahern" },
+    ],
     // ADDRESS: if the owners switch the Google profile to a service-area business (hidden address),
     // keep this PostalAddress but drop streetAddress, so the site and the profile stay consistent.
     address: {

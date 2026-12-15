@@ -8,7 +8,7 @@ export default function ServiceAreasStrip() {
     <section id="service-areas" className="bg-white py-20 lg:py-28 border-t border-cream-warm">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row gap-12 lg:gap-24">
         <div className="lg:w-96 flex-shrink-0">
-          <p className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-4">Where We Work</p>
+          <p className="text-gold-deep text-xs font-semibold tracking-[0.2em] uppercase mb-4">Where We Work</p>
           <h2 className="font-serif text-4xl md:text-5xl text-charcoal leading-tight mb-6">
             Akron, Fairlawn &amp; Summit County.
           </h2>

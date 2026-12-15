@@ -32,7 +32,7 @@ export default function Hero() {
           {/* Eyebrow */}
           <motion.h1
             {...fadeUp(0.1)}
-            className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-8"
+            className="text-gold-pale text-xs font-semibold tracking-[0.2em] uppercase mb-8"
           >
             Insulation Contractor · Akron, Fairlawn &amp; Summit County
           </motion.h1>
@@ -53,9 +53,10 @@ export default function Hero() {
           <p
             className="text-white/60 text-lg md:text-xl leading-relaxed max-w-2xl mb-12"
           >
-            Four Leaf Comfort Solutions is a family-owned insulation company in
-            Fairlawn. We help homeowners in Akron and across Summit County with
-            attic insulation, wall insulation, air sealing and insulation removal,
+            Four Leaf Comfort Solutions is a family-owned insulation company
+            started by two brothers born and raised in Akron. From our office in
+            Fairlawn, we help homeowners across Summit County with blown-in attic
+            insulation, wall insulation, air sealing and insulation removal,
             starting with a free inspection and a written quote.
           </p>
 

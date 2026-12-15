@@ -70,7 +70,7 @@ export default function Process() {
             initial={{ opacity: 0 }}
             animate={inView ? { opacity: 1 } : {}}
             transition={{ duration: 0.5 }}
-            className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-4"
+            className="text-gold-deep text-xs font-semibold tracking-[0.2em] uppercase mb-4"
           >
             What We Actually Do
           </motion.p>

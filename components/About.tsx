@@ -17,7 +17,7 @@ export default function About() {
               initial={{ opacity: 0 }}
               animate={inView ? { opacity: 1 } : {}}
               transition={{ duration: 0.5 }}
-              className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-4"
+              className="text-gold-deep text-xs font-semibold tracking-[0.2em] uppercase mb-4"
             >
               Our Story
             </motion.p>
@@ -48,8 +48,10 @@ export default function About() {
             className="flex-1 flex flex-col gap-5 text-charcoal-light text-base lg:text-lg leading-relaxed"
           >
             <p>
-              Four Leaf Comfort Solutions is a family-owned business. Our father has more than 25 years of experience in
-              the insulation industry. We grew up around this trade, and we
+              Four Leaf Comfort Solutions is a family-owned business started by
+              brothers Liam and Aidan Ahern, who were born and raised in Akron.
+              Our father has more than 25 years of experience in the insulation
+              industry. We grew up around this trade, and we
               started Four Leaf to bring that hands-on knowledge to
               homeowners across Northeast Ohio in a way that feels personal
               rather than corporate.

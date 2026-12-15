@@ -11,7 +11,7 @@ const config: Config = {
       colors: {
         green: {
           DEFAULT: "#2D6B4F",
-          dark: "#255445",
+          dark: "#1F4A3C",
           mid: "#3A7A5E",
           light: "#4A8A6E",
           muted: "#5A9A7E",
@@ -20,6 +20,8 @@ const config: Config = {
           DEFAULT: "#D6B261",
           light: "#E8CB85",
           pale: "#F4E4B8",
+          // Darker gold for small text on white or cream (meets WCAG AA 4.5:1).
+          deep: "#7A5D14",
         },
         cream: {
           DEFAULT: "#F7F3EE",

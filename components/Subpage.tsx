@@ -30,7 +30,7 @@ export const plain = (t: string) => t.replace(LINK, "$1");
 export function Crumbs({ items }: { items: { name: string; path?: string }[] }) {
   return (
     <nav aria-label="Breadcrumb" className="mb-6">
-      <ol className="flex flex-wrap items-center gap-1.5 text-white/50 text-xs">
+      <ol className="flex flex-wrap items-center gap-1.5 text-white/80 text-xs">
         {items.map((it, i) => (
           <li key={it.name} className="flex items-center gap-1.5">
             {i > 0 && <ChevronRight size={12} className="text-white/30" />}
@@ -54,11 +54,11 @@ export function SubHero({
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[420px] rounded-full bg-white/8 blur-[140px] pointer-events-none" />
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-32 pb-16 lg:pt-40 lg:pb-24">
         <Crumbs items={crumbs} />
-        <p className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-5">{eyebrow}</p>
+        <p className="text-gold-pale text-xs font-semibold tracking-[0.2em] uppercase mb-5">{eyebrow}</p>
         <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-white leading-[1.1] tracking-tight max-w-4xl mb-6">
           {h1}
         </h1>
-        <p className="text-white/65 text-lg md:text-xl leading-relaxed max-w-3xl mb-10">{lede}</p>
+        <p className="text-white/80 text-lg md:text-xl leading-relaxed max-w-3xl mb-10">{lede}</p>
         <div className="flex flex-col sm:flex-row gap-4">
           <a
             href="#contact"
@@ -135,7 +135,7 @@ export function Sidebar({ current }: { current?: string }) {
     <aside className="flex flex-col gap-6 lg:sticky lg:top-28">
       <div className="bg-green-dark rounded-2xl p-7 text-white">
         <p className="font-serif text-2xl leading-snug mb-3">Free inspection, written quote.</p>
-        <p className="text-white/60 text-sm leading-relaxed mb-6">
+        <p className="text-white/80 text-sm leading-relaxed mb-6">
           We measure, check what you have now and put the scope and price in writing. No obligation.
         </p>
         <a href="tel:3307528971" data-loc="sidebar" className="flex items-center justify-center gap-2 bg-gold text-green-dark font-semibold py-3.5 rounded-full mb-3">
@@ -144,10 +144,10 @@ export function Sidebar({ current }: { current?: string }) {
         <a href="#contact" className="flex items-center justify-center gap-2 border border-white/25 text-white/85 font-medium py-3.5 rounded-full">
           Request online <ArrowRight size={15} />
         </a>
-        <p className="text-white/40 text-xs text-center mt-4">Mon–Fri, 8 AM – 6 PM · Insured · Family-owned</p>
+        <p className="text-white/75 text-xs text-center mt-4">Mon–Fri, 8 AM – 6 PM · Insured · Family-owned</p>
       </div>
       <div className="bg-white rounded-2xl p-7 border border-cream-warm">
-        <p className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-4">Services</p>
+        <p className="text-gold-deep text-xs font-semibold tracking-[0.2em] uppercase mb-4">Services</p>
         <ul className="flex flex-col gap-2.5">
           {services.map((s) => (
             <li key={s.slug}>
@@ -161,7 +161,7 @@ export function Sidebar({ current }: { current?: string }) {
             </li>
           ))}
         </ul>
-        <p className="text-gold text-xs font-semibold tracking-[0.2em] uppercase mt-7 mb-4">Service areas</p>
+        <p className="text-gold-deep text-xs font-semibold tracking-[0.2em] uppercase mt-7 mb-4">Service areas</p>
         <ul className="flex flex-col gap-2.5">
           {cities.map((c) => (
             <li key={c.slug}>

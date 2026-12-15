@@ -70,7 +70,7 @@ export default function CityPage({ slug }: { slug: string }) {
               <section>
                 <h2 className="font-serif text-3xl md:text-[34px] text-charcoal leading-tight mb-5">Why {c.city} homeowners call Four Leaf</h2>
                 <ul className="flex flex-col gap-3 max-w-3xl text-charcoal-light text-[17px] leading-relaxed list-disc pl-5">
-                  <li><strong className="text-charcoal">Family-owned and local.</strong> Our office is on Ridgewood Road in Fairlawn.</li>
+                  <li><strong className="text-charcoal">Family-owned and local.</strong> Started by brothers born and raised in Akron, with our office on Ridgewood Road in Fairlawn.</li>
                   <li><strong className="text-charcoal">Experience behind us.</strong> Our father has more than 25 years in the insulation industry.</li>
                   <li><strong className="text-charcoal">Measured, written quotes.</strong> We measure first and put the price in writing.</li>
                   <li><strong className="text-charcoal">Insured.</strong></li>
