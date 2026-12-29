@@ -4,6 +4,7 @@ import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import { SubHero, Sidebar } from "@/components/Subpage";
+import { GuideCards } from "@/components/Guides";
 import { areasPage, cities, serviceArea, counties, breadcrumbSchema, ogBase } from "@/lib/site";
 import { ArrowRight, MapPin } from "lucide-react";
 
@@ -44,7 +45,7 @@ export default function ServiceAreas() {
                 ))}
               </ul>
               <p className="text-charcoal-light text-[17px] leading-relaxed max-w-3xl mb-10">
-                Searching for insulation contractors near me? If you live in one of these towns, we come to you:
+                Searching for insulation contractors or installers near me? If you live in one of these towns, we come to you:
                 the free inspection happens at your home. Don&apos;t see your town? If you&apos;re in {counties.join(", ").replace(/, ([^,]*)$/, " or $1")} County, call{" "}
                 <a href="tel:3307528971" className="text-green-dark font-semibold">(330) 752-8971</a> and ask.
               </p>
@@ -63,6 +64,7 @@ export default function ServiceAreas() {
             <Sidebar />
           </div>
         </section>
+        <GuideCards title="Homeowner guides" intro="Questions homeowners in these towns ask us most often, answered plainly." />
         <ContactCTA location="service_areas" />
       </main>
       <Footer home="/" />
