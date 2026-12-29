@@ -18,6 +18,7 @@ export default function Nav({ home = "" }: { home?: string }) {
   const links = [
     ...sectionLinks.map((l) => ({ ...l, href: home + l.href })),
     { label: "Service Areas", href: "/service-areas" },
+    { label: "Guides", href: "/insulation-guides" },
   ];
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -52,12 +53,12 @@ export default function Nav({ home = "" }: { home?: string }) {
             </a>
 
             {/* Desktop nav */}
-            <nav className="hidden lg:flex items-center gap-8">
+            <nav className="hidden xl:flex items-center gap-7">
               {links.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-white/70 hover:text-white text-sm font-medium tracking-wide transition-colors duration-200"
+                  className="text-white/70 hover:text-white text-sm font-medium tracking-wide whitespace-nowrap transition-colors duration-200"
                 >
                   {link.label}
                 </a>
@@ -65,7 +66,7 @@ export default function Nav({ home = "" }: { home?: string }) {
             </nav>
 
             {/* CTA */}
-            <div className="hidden lg:flex items-center gap-4">
+            <div className="hidden xl:flex items-center gap-4 whitespace-nowrap">
               <a
                 href="tel:3307528971"
                 className="flex items-center gap-2 text-gold/80 hover:text-gold text-sm font-medium transition-colors"
@@ -82,7 +83,7 @@ export default function Nav({ home = "" }: { home?: string }) {
             </div>
 
             {/* Mobile: tap-to-call + menu button */}
-            <div className="flex lg:hidden items-center gap-2">
+            <div className="flex xl:hidden items-center gap-2">
               <a
                 href="tel:3307528971"
                 data-loc="header_mobile"
@@ -112,7 +113,7 @@ export default function Nav({ home = "" }: { home?: string }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 bg-green-dark pt-20 px-6 lg:hidden"
+            className="fixed inset-0 z-40 bg-green-dark pt-20 px-6 xl:hidden"
           >
             <nav className="flex flex-col gap-6 pt-8">
               {links.map((link) => (

@@ -93,6 +93,11 @@ export default function Footer({ home = "" }: { home?: string }) {
                     All service areas
                   </a>
                 </li>
+                <li>
+                  <a href="/insulation-guides" className="text-white/65 hover:text-white text-sm transition-colors">
+                    Homeowner guides
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

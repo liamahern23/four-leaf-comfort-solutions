@@ -1,0 +1,401 @@
+{
+ "index": {
+  "title": "Insulation Guides for Northeast Ohio Homes | Four Leaf",
+  "meta": "Plain-language guides for Akron and Summit County homeowners: ice dams, drafts, cold rooms, heating bills and how much attic insulation you need.",
+  "h1": "Insulation guides for Northeast Ohio homeowners",
+  "lede": "Straight answers to the winter questions we hear most in Akron, Fairlawn and Summit County. No sales pitch, and no promises we can't keep."
+ },
+ "articles": [
+  {
+   "slug": "ice-dams-northeast-ohio",
+   "title": "Ice Dams in Northeast Ohio: Causes and What Helps",
+   "meta": "Why ice dams form on Akron and Summit County roofs, what attic air sealing and insulation can and can't do, and how to handle one safely.",
+   "h1": "Ice dams in Northeast Ohio: why they form and what helps",
+   "lede": "Ice dams are one of the most-searched winter home problems in Summit, Stark, Portage and Medina counties, and searches climb every January and February. Here's what causes them, where attic air sealing and insulation fit in, and what they can't do.",
+   "card": "What causes the ridge of ice at the roof edge, what attic work can and can't do, and how to deal with one safely.",
+   "image": {
+    "src": "/images/site/attic-baffles-at-eaves.jpg",
+    "w": 720,
+    "h": 1280,
+    "alt": "Baffles installed at the eaves of an attic, where the roof meets the outside wall",
+    "caption": "The eaves, seen from inside the attic. This is the cold edge of the roof where ice dams build up outside."
+   },
+   "services": [
+    "air-sealing",
+    "attic-insulation",
+    "attic-baffles-ventilation"
+   ],
+   "sections": [
+    {
+     "h": "What an ice dam is",
+     "p": [
+      "An ice dam is a ridge of ice along the bottom edge of a roof. It holds back water from melting snow higher up. That water can back up under the shingles and leak into the attic, ceilings or walls. IBHS describes this as the main way ice dams cause damage."
+     ]
+    },
+    {
+     "h": "Why ice dams form",
+     "p": [
+      "An ice dam needs snow on the roof, a roof surface that is above freezing higher up, and a roof edge that is below freezing. Snow melts on the warmer part of the roof, the water runs down to the cold overhang at the eaves, and it freezes again. Each melt and freeze adds to the ridge.",
+      "Most of the heat that warms the roof comes from the house. The University of Minnesota Extension notes that in many homes, warm air leaking up through the ceiling into the attic is the biggest source. Heat moving through thin or uneven attic insulation adds to it.",
+      "Weather and roof shape matter too: how much snow sits on the roof, how cold it gets and how often it thaws. That's why two similar houses on the same street can behave differently."
+     ]
+    },
+    {
+     "h": "Where attic air sealing and insulation fit in",
+     "p": [
+      "ENERGY STAR lists ice dams as a common sign of attic air leaks, and says sealing those leaks and insulating can help alleviate them. The University of Minnesota Extension recommends the same order: [air seal the attic floor](/air-sealing) first so warm, moist air stops getting into the attic, then [add insulation](/attic-insulation).",
+      "In a vented attic, the soffit vents at the eaves also need to stay open. [Baffles](/attic-baffles-ventilation) keep new insulation from covering them."
+     ],
+     "sub": [
+      {
+       "h": "What this work can't do",
+       "p": [
+        "Air sealing and insulation reduce the heat that reaches the roof. They don't control the weather, and we can't promise a house will never get an ice dam again. A heavy snow followed by a thaw can still cause one.",
+        "Attic work also won't repair a roof that is already leaking or damaged. We're an insulation company, not a roofer. If water is coming in, call a roofing contractor first."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "If you have an ice dam right now",
+     "list": [
+      "Stay off an icy roof, and don't chip at the ice. Both can hurt you and the shingles.",
+      "A roof rake used from the ground can pull snow off the lower part of the roof. The University of Minnesota Extension cautions that rakes can damage roofing, and IBHS suggests one with wheels so the blade rides above the shingles.",
+      "Look up before you rake. Keep the pole well clear of power lines.",
+      "If water is coming through a ceiling or wall, call a roofer. Once things dry out, an attic inspection can show where the heat is getting in."
+     ]
+    },
+    {
+     "h": "What we look at on an attic inspection",
+     "list": [
+      "Air leaks in the attic floor: top plates, wiring and plumbing holes, recessed lights, chases and the attic hatch. ENERGY STAR also lists the spaces behind kneewalls in finished attic rooms.",
+      "How deep the existing insulation is, and whether it's even. Dirty insulation can be a sign that air is moving through it.",
+      "Whether the soffit vents are open and baffles are in place.",
+      "Bath fans or other exhaust ducts that end in the attic instead of outside.",
+      "Signs of moisture on the roof deck or framing, which we point out if we see them."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Does more insulation mean no more ice dams?",
+     "a": "Not by itself, and we won't promise that. Insulation slows heat moving into the attic, and air sealing stops warm air leaking into it. Together they reduce one of the main causes. Weather and roof design still play a part."
+    },
+    {
+     "q": "Are icicles a sign of a problem?",
+     "a": "Not always. Icicles form whenever snow melts and refreezes at the roof edge. A thick ridge of ice along the eaves, or water stains on ceilings near outside walls, is worth having looked at."
+    },
+    {
+     "q": "Can you inspect the attic in the winter?",
+     "a": "Yes. The inspection happens inside your house and attic, and winter is a good time to see where heat is escaping. It's free, and you get a written scope and price."
+    }
+   ],
+   "sources": [
+    {
+     "title": "University of Minnesota Extension: Dealing with and preventing ice dams",
+     "url": "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/dealing-with-and-preventing-ice-dams"
+    },
+    {
+     "title": "Insurance Institute for Business & Home Safety (IBHS): Ice dams",
+     "url": "https://ibhs.org/ibhs-news-releases/ice-dams-prevent-them-and-your-roof-will-thank-you/"
+    },
+    {
+     "title": "ENERGY STAR: Attic air sealing project",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project"
+    }
+   ],
+   "published": "2026-12-29",
+   "modified": "2026-12-29"
+  },
+  {
+   "slug": "drafty-house-winter",
+   "title": "Drafty House in Winter? Where the Cold Air Gets In",
+   "meta": "Where drafts in Northeast Ohio homes usually come from, simple checks you can do yourself, and when attic air sealing or wall insulation makes sense.",
+   "h1": "Drafty house in winter? Where the cold air is getting in",
+   "lede": "Drafts are one of the first things homeowners in Akron and Summit County notice when the weather turns cold. The cold air you feel by a window is often only part of the story. Here's how drafts work, where to look and what you can check yourself.",
+   "card": "How winter drafts work, the leaks you can't see, and three checks you can do yourself before calling anyone.",
+   "image": {
+    "src": "/images/site/thermal-camera-inspection.jpg",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Four Leaf technician pointing a thermal camera at a wall during a home inspection",
+    "caption": "A thermal camera can help show where cold air is coming in during an inspection."
+   },
+   "services": [
+    "air-sealing",
+    "wall-insulation",
+    "attic-insulation"
+   ],
+   "sections": [
+    {
+     "h": "Why a house feels drafty in winter",
+     "p": [
+      "Warm air rises. In winter it escapes through gaps near the top of the house, mostly into the attic, and cold outside air is pulled in through gaps lower down to replace it. Building scientists call this the stack effect. The colder it is outside, the harder it pulls.",
+      "So the cold air you feel at a window or outlet may be driven by leaks you never see, up in the attic floor."
+     ]
+    },
+    {
+     "h": "Where the leaks usually are",
+     "p": [
+      "ENERGY STAR lists these as common attic air leaks:"
+     ],
+     "list": [
+      "Where interior and exterior walls meet the attic floor (the top plates)",
+      "Holes for wiring, plumbing pipes and vents",
+      "Recessed lights",
+      "Dropped soffits over cabinets or stairways that are open to the attic",
+      "Furnace flue and duct chases",
+      "The attic hatch or pull-down stairs",
+      "Behind and under kneewalls in finished attic rooms"
+     ]
+    },
+    {
+     "h": "Lower in the house",
+     "p": [
+      "Doors, windows and the foundation are the other places ENERGY STAR suggests sealing. In a basement, look where the wood framing sits on top of the foundation wall, and around pipes and wires that pass through it.",
+      "In older homes, outside walls with little or no insulation can also feel cold to the touch and make a room feel drafty. [Wall insulation for existing homes](/wall-insulation) is blown into the wall cavities without removing the walls."
+     ]
+    },
+    {
+     "h": "Three checks you can do yourself",
+     "list": [
+      "Paper test: close a door or window on a sheet of paper. If it slides out without tearing, the seal is loose. (ENERGY STAR)",
+      "Smoke test: on a cool, windy day, close the windows, turn off the furnace and water heater, and turn on the bath and kitchen exhaust fans. Hold a lit incense stick near likely leaks and watch where the smoke moves. (ENERGY STAR)",
+      "Attic look: from the hatch, look for dark, dirty spots in the insulation. ENERGY STAR notes these can show where air has been moving through it."
+     ]
+    },
+    {
+     "h": "What fixes what",
+     "p": [
+      "Weatherstripping and caulk are good do-it-yourself fixes for doors and windows. Gaps in the attic floor are harder to reach, especially once insulation covers them, which is why [attic air sealing](/air-sealing) is done before [new insulation](/attic-insulation) is blown in.",
+      "Our free inspection looks at the attic floor, the insulation and, where it makes sense, the walls. You get a written scope that lists each item separately, so you can see what's being sealed."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Are windows the main source of drafts?",
+     "a": "They're where most people feel drafts, but ENERGY STAR lists the attic floor and the foundation as places to seal too. Because warm air leaves through the top of the house, attic leaks can be what pulls the cold air in."
+    },
+    {
+     "q": "Should I seal or insulate first?",
+     "a": "Seal first. ENERGY STAR recommends sealing air leaks before adding insulation, because new insulation buries the gaps and makes them hard to reach."
+    },
+    {
+     "q": "Is it safe to seal up a house too tightly?",
+     "a": "Furnaces, water heaters and other fuel-burning appliances need to vent properly. After air sealing, it's a good idea to have a heating contractor check that they still do. If you have older gas appliances, mention it on the inspection."
+    }
+   ],
+   "sources": [
+    {
+     "title": "ENERGY STAR: Attic air sealing project",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project"
+    },
+    {
+     "title": "ENERGY STAR: DIY checks and recommended insulation levels",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections"
+    }
+   ],
+   "published": "2026-12-29",
+   "modified": "2026-12-29"
+  },
+  {
+   "slug": "cold-rooms-high-heating-bills",
+   "title": "Cold Rooms and High Heating Bills: What to Check",
+   "meta": "Why one room stays cold in a Northeast Ohio winter, what really drives heating bills, and what an attic and insulation inspection can and can't tell you.",
+   "h1": "Cold rooms and high heating bills: what to check first",
+   "lede": "A bedroom that never warms up, a room over the garage that's cold all winter, a gas bill that looks higher than last year. These are common in Northeast Ohio homes, and they don't all have the same cause. Here's how to narrow it down.",
+   "card": "Why one room stays cold, what actually drives a winter heating bill, and what to check before you spend money.",
+   "image": {
+    "src": "/images/site/attic-inspection-existing-insulation.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Flashlight on thin, uneven existing insulation in an attic during an inspection",
+    "caption": "Thin, uneven attic insulation found on an inspection. Not our installation."
+   },
+   "services": [
+    "attic-insulation",
+    "air-sealing",
+    "wall-insulation"
+   ],
+   "sections": [
+    {
+     "h": "Why one room is colder than the rest",
+     "list": [
+      "It's under the attic with thin or uneven insulation, or with air leaks in the ceiling.",
+      "It's a finished attic room. ENERGY STAR notes that the floor framing under kneewalls is often open and can leak air.",
+      "It sits over an unheated space such as a garage, porch or crawlspace.",
+      "It has outside walls with little or no insulation, common in older homes.",
+      "It's far from the furnace, or its heating ducts are undersized, leaking or closed. That's a question for a heating contractor, not an insulation company."
+     ]
+    },
+    {
+     "h": "What drives a winter heating bill",
+     "p": [
+      "The weather comes first: a colder month uses more fuel. So do fuel prices, the thermostat setting, the age and efficiency of the furnace or boiler, and how much heat the house loses through its attic, walls and air leaks.",
+      "When you compare bills, compare the same month in different years and look at how much gas or electricity you used, not only the dollar amount. A higher bill in a colder month, or after a rate change, doesn't necessarily mean anything changed in the house."
+     ]
+    },
+    {
+     "h": "What sealing and insulating can do",
+     "p": [
+      "ENERGY STAR's methodology estimates that sealing air leaks and adding insulation saves homeowners an average of 15% on heating and cooling costs, or 11% on total energy costs. That's a national estimate from the EPA, not a promise for any one house. Your result depends on what you have now, your heating system and the weather. We don't quote a bill reduction, because we can't measure it ahead of time.",
+      "What we can tell you is what's in your attic today. We tell you how it compares with ENERGY STAR's recommended levels for this climate zone, and where air is leaking. See [how much attic insulation a Northeast Ohio home needs](/insulation-guides/how-much-attic-insulation-ohio)."
+     ]
+    },
+    {
+     "h": "Simple things to check yourself",
+     "list": [
+      "Feel the ceiling and the outside walls of the cold room. Surfaces that feel much colder than in other rooms can point to missing insulation or air leaks.",
+      "Check that the room's heat registers are open and not blocked by furniture or rugs.",
+      "Look in the attic above the room, if you can safely see it from the hatch. Compare the insulation depth there with the rest of the attic.",
+      "If the room is over the garage, look at the garage ceiling for gaps, open framing or missing insulation."
+     ]
+    },
+    {
+     "h": "When to call us, and when to call someone else",
+     "p": [
+      "If the cold room is under the attic, in a finished attic, or has cold outside walls, a free inspection is a good next step. We check the [attic insulation](/attic-insulation), the [air leaks](/air-sealing) and, where it makes sense, the [walls](/wall-insulation), and put the scope and price in writing.",
+      "If the furnace runs constantly, rooms far from it are cold, or airflow at the registers is weak, start with a heating contractor."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Will insulation lower my heating bill?",
+     "a": "It reduces how much heat escapes, but we don't promise a dollar amount. Your bill also depends on the weather, fuel prices, your thermostat and your heating system. ENERGY STAR's national estimate is an average, not a guarantee for your house."
+    },
+    {
+     "q": "Why is the room over my garage so cold?",
+     "a": "It has cold air below it as well as outside walls and often a roof above, so it loses heat on more sides than other rooms. Gaps or missing insulation between the garage ceiling and the room floor make it worse. Ducts that run a long way to reach it can add to it."
+    },
+    {
+     "q": "Do you do home energy audits?",
+     "a": "Our free inspection isn't a certified home energy audit. It focuses on the attic, insulation and air leaks, and ends with a written scope and price for the insulation work. If you want a full energy audit of the heating system and the whole house, ask a certified energy auditor."
+    }
+   ],
+   "sources": [
+    {
+     "title": "ENERGY STAR: Seal and insulate savings methodology",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/methodology"
+    },
+    {
+     "title": "ENERGY STAR: Attic air sealing project",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project"
+    },
+    {
+     "title": "ENERGY STAR: DIY checks and recommended insulation levels",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections"
+    }
+   ],
+   "published": "2026-12-29",
+   "modified": "2026-12-29"
+  },
+  {
+   "slug": "how-much-attic-insulation-ohio",
+   "title": "How Much Attic Insulation Do You Need in Ohio?",
+   "meta": "Recommended attic insulation levels for Summit County and Northeast Ohio (climate zone 5), how to check what you have, and fiberglass vs. cellulose.",
+   "h1": "How much attic insulation does a Northeast Ohio home need?",
+   "lede": "Attic insulation is the most-searched insulation topic in our four-county area, and the first question is usually how much is enough. Here are the recommended levels for this climate zone, how to check your attic and what to know before adding more.",
+   "card": "The recommended R-value for Summit County attics, how to measure what you have, and blown-in fiberglass vs. cellulose.",
+   "image": {
+    "src": "/images/site/insulation-blowing-machine.jpg",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Insulation blowing machine used to install loose-fill attic insulation",
+    "caption": "The machine that blows loose-fill insulation up a hose into the attic."
+   },
+   "services": [
+    "attic-insulation",
+    "blown-in-insulation",
+    "insulation-removal"
+   ],
+   "sections": [
+    {
+     "h": "Summit County is in climate zone 5",
+     "p": [
+      "Ohio's energy code lists Summit County, which includes Akron and Fairlawn, in climate zone 5A, along with most of Northeast Ohio. ENERGY STAR's recommended insulation levels are set by climate zone."
+     ]
+    },
+    {
+     "h": "The recommended levels",
+     "p": [
+      "For climate zones 5 to 8, ENERGY STAR recommends:"
+     ],
+     "list": [
+      "Uninsulated attic: R-49 to R-60",
+      "Attic with 3 to 4 inches of existing insulation: add R-38 to R-49",
+      "Floors over unheated spaces: R-25 to R-30"
+     ],
+     "sub": [
+      {
+       "h": "R-value, not inches",
+       "p": [
+        "R-value measures how well insulation slows heat. The depth it takes to reach a given R-value depends on the product. Every bag of loose-fill insulation has a coverage chart that shows the installed depth and number of bags needed for each R-value. That's why our quotes name a target R-value rather than a number of inches."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "How to check your own attic",
+     "list": [
+      "Look from the hatch or pull-down stairs with a flashlight. Don't step between the joists. The ceiling below won't hold you.",
+      "Push a ruler down through the insulation to the ceiling in a few spots. Depth often varies across an attic.",
+      "Note what it looks like: fluffy fibers (fiberglass), gray shredded paper (cellulose), or batts in rolls.",
+      "If you see pebble-like gray-brown or silver-gold granules, that may be vermiculite. The EPA advises leaving it alone and assuming it may contain asbestos. If it has to come out, that's a job for a trained, certified asbestos professional. Tell us before the inspection.",
+      "Look for dark, dirty patches, which can mean air leaks, and for damage from rodents or moisture."
+     ]
+    },
+    {
+     "h": "Blown-in fiberglass or cellulose?",
+     "p": [
+      "Both are installed as loose fill blown through a hose, and both work over existing insulation in most attics. Each is rated by R-value per inch on the bag. Which one fits depends on the attic, what's already there and your preference. More on how it goes in: [blown-in insulation](/blown-in-insulation)."
+     ]
+    },
+    {
+     "h": "Before more insulation goes in",
+     "list": [
+      "Air sealing: gaps in the attic floor are sealed first, because new insulation buries them. See [attic air sealing](/air-sealing).",
+      "Baffles: in a vented attic, baffles keep insulation off the soffit vents. See [baffles and ventilation](/attic-baffles-ventilation).",
+      "Removal: insulation that's wet, moldy or damaged by rodents usually comes out first. See [insulation removal](/insulation-removal).",
+      "Cost: square footage, access, the target R-value and any prep work set the price. See [what affects attic insulation cost](/attic-insulation)."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Is more insulation always better?",
+     "a": "Each extra inch slows heat loss a little less than the one before it. That's why ENERGY STAR gives a recommended range for each climate zone rather than saying 'as much as possible'."
+    },
+    {
+     "q": "Can new insulation go on top of the old?",
+     "a": "Usually, yes, if the old insulation is dry and in good shape. Wet, moldy or rodent-damaged insulation should come out first, and air sealing should be done before anything is added."
+    },
+    {
+     "q": "How long does attic insulation last?",
+     "a": "Undisturbed, dry attic insulation can stay in place for decades. Water leaks, rodents and work in the attic are what usually damage it."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ohio Administrative Code 4101:8-11-01 (energy code climate zones by county)",
+     "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-4101-8-11-01"
+    },
+    {
+     "title": "ENERGY STAR: DIY checks and recommended insulation levels",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections"
+    },
+    {
+     "title": "ENERGY STAR: Attic air sealing project",
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project"
+    },
+    {
+     "title": "U.S. EPA: Protect your family from exposures to asbestos (vermiculite insulation)",
+     "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos"
+    }
+   ],
+   "published": "2026-12-29",
+   "modified": "2026-12-29"
+  }
+ ]
+}

@@ -174,6 +174,8 @@ export function Sidebar({ current }: { current?: string }) {
             <a href="/service-areas" className="text-charcoal-light hover:text-green-dark text-sm transition-colors">All areas we serve</a>
           </li>
         </ul>
+        <p className="text-gold-deep text-xs font-semibold tracking-[0.2em] uppercase mt-7 mb-4">Homeowner guides</p>
+        <a href="/insulation-guides" className="text-charcoal-light hover:text-green-dark text-sm transition-colors">Ice dams, drafts, cold rooms and more</a>
       </div>
     </aside>
   );

@@ -5,6 +5,8 @@ import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import { SubHero, Figure, Sections, Sidebar, RelatedServices } from "@/components/Subpage";
+import { GuideCards } from "@/components/Guides";
+import { articlesFor } from "@/lib/articles";
 import { getService, serviceSchema, breadcrumbSchema, ogBase } from "@/lib/site";
 
 export function serviceMetadata(slug: string): Metadata {
@@ -38,6 +40,7 @@ export default function ServicePage({ slug }: { slug: string }) {
           </div>
         </section>
         <RelatedServices slugs={s.related} />
+        <GuideCards items={articlesFor(s.slug)} title={`Guides related to ${s.short.toLowerCase()}`} bg="bg-cream" />
         <FAQ items={s.faqs} title={`${s.short} questions.`} id="questions" />
         <ContactCTA location={`service_${s.slug}`} defaultService={s.short} />
       </main>

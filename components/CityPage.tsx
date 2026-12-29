@@ -5,6 +5,7 @@ import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import { SubHero, Figure, Sections, Sidebar } from "@/components/Subpage";
+import { GuideCards } from "@/components/Guides";
 import { getCity, services, breadcrumbSchema, ogBase } from "@/lib/site";
 import { ArrowRight } from "lucide-react";
 
@@ -80,6 +81,7 @@ export default function CityPage({ slug }: { slug: string }) {
             <Sidebar />
           </div>
         </section>
+        <GuideCards title={`Winter guides for ${c.city} homeowners`} intro="Ice dams, drafts, cold rooms and how much attic insulation a Northeast Ohio home needs, explained without the sales pitch." />
         <FAQ items={c.faqs} title={`${c.city} insulation questions.`} id="questions" />
         <ContactCTA location={`city_${c.slug}`} />
       </main>

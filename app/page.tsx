@@ -15,6 +15,7 @@ import FAQ from "@/components/FAQ";
 import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
 import ServiceAreasStrip from "@/components/ServiceAreasStrip";
+import { GuideCards } from "@/components/Guides";
 import type { Metadata } from "next";
 import { home } from "@/lib/site";
 
@@ -42,6 +43,7 @@ export default function Home() {
         <BeforeAfter />
         <Gallery />
         <ServiceAreasStrip />
+        <GuideCards title="Insulation guides for Northeast Ohio homes" intro="Plain answers to the winter questions homeowners search for most: ice dams, drafts, cold rooms, heating bills and how much attic insulation you need." />
         <FAQ />
         <ContactCTA />
       </main>
