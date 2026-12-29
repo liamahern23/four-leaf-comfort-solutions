@@ -34,7 +34,7 @@ export default function CityPage({ slug }: { slug: string }) {
       <Nav home="/" />
       <main>
         <SubHero
-          eyebrow={`Serving ${c.city} from Fairlawn`}
+          eyebrow={c.city === "Fairlawn" ? "Family-owned and based in Fairlawn" : `Serving ${c.city} from Fairlawn`}
           h1={c.h1}
           lede={c.intro[0]}
           crumbs={[{ name: "Home", path: "/" }, { name: "Service Areas", path: "/service-areas" }, { name: `${c.city}, OH` }]}
@@ -70,7 +70,7 @@ export default function CityPage({ slug }: { slug: string }) {
               <section>
                 <h2 className="font-serif text-3xl md:text-[34px] text-charcoal leading-tight mb-5">Why {c.city} homeowners call Four Leaf</h2>
                 <ul className="flex flex-col gap-3 max-w-3xl text-charcoal-light text-[17px] leading-relaxed list-disc pl-5">
-                  <li><strong className="text-charcoal">Family-owned and local.</strong> Started by brothers born and raised in Akron, with our office on Ridgewood Road in Fairlawn.</li>
+                  <li><strong className="text-charcoal">Family-owned and local.</strong> Started by brothers born and raised in Akron and based in Fairlawn. We come to your home for the inspection.</li>
                   <li><strong className="text-charcoal">Experience behind us.</strong> Our father has more than 25 years in the insulation industry.</li>
                   <li><strong className="text-charcoal">Measured, written quotes.</strong> We measure first and put the price in writing.</li>
                   <li><strong className="text-charcoal">Insured.</strong></li>

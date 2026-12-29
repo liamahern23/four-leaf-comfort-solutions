@@ -13,7 +13,7 @@ export default function ServiceAreasStrip() {
             Akron, Fairlawn &amp; Summit County.
           </h2>
           <p className="text-charcoal-light text-base leading-relaxed mb-8">
-            Our office is in Fairlawn. We work on homes across {counties.join(", ").replace(/, ([^,]*)$/, " and $1")} counties.
+            We’re based in Fairlawn and come to homes across {counties.join(", ").replace(/, ([^,]*)$/, " and $1")} counties.
           </p>
           <a href="/service-areas" className="inline-flex items-center gap-2 text-green-dark font-semibold text-sm hover:text-green-mid">
             All service areas <ArrowRight size={15} />

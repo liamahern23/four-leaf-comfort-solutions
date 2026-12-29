@@ -38,9 +38,9 @@ export default function Footer({ home = "" }: { home?: string }) {
                 <Phone size={14} className="text-gold/50" />
                 (330) 752-8971
               </a>
-              <a href={business.mapsUrl} className="flex items-center gap-3 text-white/65 hover:text-white/70 transition-colors text-sm">
+              <a href="/service-areas" className="flex items-center gap-3 text-white/65 hover:text-white/70 transition-colors text-sm">
                 <MapPin size={14} className="text-gold/50" />
-                3490 Ridgewood Rd, Suite G, Fairlawn, OH 44333
+                Based in Fairlawn, OH. We come to you.
               </a>
               <span className="text-white/65 text-sm pl-[26px]">Mon–Fri, 8 AM – 6 PM</span>
             </div>

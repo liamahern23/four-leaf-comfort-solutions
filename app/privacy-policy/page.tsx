@@ -137,7 +137,7 @@ export default function PrivacyPolicy() {
           <h2>Changes and contact</h2>
           <p>We will post any changes here with a new date.</p>
           <p data-loc="privacy_policy">
-            Four Leaf Comfort Solutions, 3490 Ridgewood Rd, Fairlawn, OH 44333
+            Four Leaf Comfort Solutions (mailing address, not open to visitors), 3490 Ridgewood Rd, Suite G, Fairlawn, OH 44333
             <br />
             <a className={link} href="tel:3307528971">(330) 752-8971</a>
             <br />

@@ -50,17 +50,15 @@ export function businessSchema() {
       { "@type": "Person", name: "Liam Ahern" },
       { "@type": "Person", name: "Aidan Ahern" },
     ],
-    // ADDRESS: if the owners switch the Google profile to a service-area business (hidden address),
-    // keep this PostalAddress but drop streetAddress, so the site and the profile stay consistent.
+    // ADDRESS: service-area business (owner confirmed Dec 29, 2026 that customers don't visit the
+    // office; the Google profile hides the address). No streetAddress, matching the profile.
     address: {
       "@type": "PostalAddress",
-      streetAddress: business.street,
       addressLocality: business.city,
       addressRegion: business.region,
       postalCode: business.zip,
       addressCountry: "US",
     },
-    geo: { "@type": "GeoCoordinates", latitude: business.lat, longitude: business.lng },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

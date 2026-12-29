@@ -120,7 +120,7 @@ export default function ContactCTA({
             >
               {[
                 { icon: Phone, label: "(330) 752-8971", href: "tel:3307528971" },
-                { icon: MapPin, label: "3490 Ridgewood Rd, Suite G, Fairlawn, OH 44333", href: business.mapsUrl },
+                { icon: MapPin, label: "We come to you: Akron, Fairlawn & Summit County", href: "/service-areas" },
               ].map(({ icon: Icon, label, href }) => (
                 <a
                   key={label}

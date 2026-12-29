@@ -23,7 +23,7 @@ const pillars = [
   {
     icon: ShieldCheck,
     title: "Insured & Local",
-    body: "We carry general liability insurance, and our office is on Ridgewood Road in Fairlawn, close to the homes we work on.",
+    body: "We carry general liability insurance, and we’re based in Fairlawn, close to the homes we work on.",
   },
   {
     icon: MapPin,

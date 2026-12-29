@@ -44,7 +44,8 @@ export default function ServiceAreas() {
                 ))}
               </ul>
               <p className="text-charcoal-light text-[17px] leading-relaxed max-w-3xl mb-10">
-                Don&apos;t see your town? If you&apos;re in {counties.join(", ").replace(/, ([^,]*)$/, " or $1")} County, call{" "}
+                Searching for insulation contractors near me? If you live in one of these towns, we come to you:
+                the free inspection happens at your home. Don&apos;t see your town? If you&apos;re in {counties.join(", ").replace(/, ([^,]*)$/, " or $1")} County, call{" "}
                 <a href="tel:3307528971" className="text-green-dark font-semibold">(330) 752-8971</a> and ask.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
